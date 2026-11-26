@@ -961,6 +961,8 @@ These rules apply to every project.
 
 18. Keep the permanent skill separate from project-specific scripts, assets, and configuration.
 
+19. For every project, the user supplies both the script and the directions for how the video is to be edited. Wait for both. The script defines the story; the user's editing directions define how it is edited, voiced, timed and presented. Follow those directions exactly. Where they conflict with a default in this skill or its references, the user's directions win. Apply this skill's standards only to what the directions leave open.
+
 ## 20. Expected Final Deliverable
 
 The objective is to produce a complete, professionally animated and edited stickman video from the user's supplied script. Depending on the project requirements, the deliverables should include:
@@ -999,7 +1001,7 @@ The final output must be a complete video production, not merely a script breakd
 
 Whenever this skill is invoked for a new project:
 
-1.  Treat the supplied script as the source of truth for the story.
+1.  Treat the supplied script as the source of truth for the story, and the user's editing directions as the source of truth for how it is edited (rule 19).
 
 2.  Analyze the script independently.
 
