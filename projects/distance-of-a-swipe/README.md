@@ -25,6 +25,13 @@ node render.js video 4         # 1920x1080, 24 fps
 python3 -I audio/mix.py        # score, SFX, ambience, mix, master (-16 LUFS / -1.5 dBTP), mux, SRT, shot list
 ```
 
+## Delivered (build/)
+- `THE_DISTANCE_OF_A_SWIPE.mp4`: 6:30, 1920×1080, 16:9, 24 fps, H.264 video with AAC audio at 192 kbps. Mastered to −16.0 LUFS integrated, true peak −1.8 dBTP.
+- `the_distance_of_a_swipe.srt`: subtitles, one entry per spoken line (93).
+- `shot_list.md`: timed list of the 67 shots, with transitions and descriptions.
+- `qc/contact_final_*.jpg`: one frame every 5 s from the final file.
+- Unintended black frames: none (black appears only on the opening horn and the closing 6:04 AM card).
+
 ## Layout
 - `cues.txt`: every spoken line, with its beat and speaker.
 - `voices.json`, `voice_post.json`: casting, delivery notes, tempo and pause settings.

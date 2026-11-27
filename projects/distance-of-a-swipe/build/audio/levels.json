@@ -1,8 +1,13 @@
 {
  "master": {
-  "integrated_lufs": -16.01,
+  "integrated_lufs": -15.99,
   "true_peak_dbtp": -1.78,
-  "lra": 4.3
+  "lra": 4.2
  },
  "stem_rms_dbfs": {
-  "voice": 
+  "voice": -21.2,
+  "music": -33.2,
+  "sfx": -32.4,
+  "ambience": -35.7
+ }
+}

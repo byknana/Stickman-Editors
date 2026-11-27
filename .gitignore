@@ -12,7 +12,6 @@ projects/*/build/*
 !projects/*/build/audio/
 projects/*/build/audio/*
 !projects/*/build/audio/levels.json
-!projects/*/build/audio/master.wav
 !projects/*/build/qc/
 projects/*/build/qc/*
 !projects/*/build/qc/contact_*.jpg
