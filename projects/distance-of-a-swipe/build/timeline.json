@@ -1,0 +1,2219 @@
+{
+ "total": 390.026,
+ "shots": [
+  {
+   "name": "b01_black",
+   "beat": 1,
+   "start": 0,
+   "dur": 0.9,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Black. Deep bus horn, very close.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 0.08,
+     "name": "bus_horn",
+     "gain": 0
+    }
+   ]
+  },
+  {
+   "name": "b01_eyes",
+   "beat": 1,
+   "start": 0.9,
+   "dur": 6.458,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Smash cut: ECU closed eyes snap open. SUNDAY, 6:04 AM.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 1.12,
+     "name": "eyes_snap",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "name": "b02_pov",
+   "beat": 2,
+   "start": 7.358,
+   "dur": 8.632,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "POV from the pillow: dawn sky, two pigeons, a traffic light swings in and clicks green to amber.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 10.183,
+     "name": "pigeon_wings",
+     "gain": -10
+    },
+    {
+     "t": 11.086,
+     "name": "distant_engines",
+     "gain": -20
+    },
+    {
+     "t": 14.256,
+     "name": "light_click",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "name": "b03_crane",
+   "beat": 3,
+   "start": 15.99,
+   "dur": 5.086,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Fast crane up from his face to a high top-down: the bed on the grass circle of a roundabout. CARVER ROAD.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 15.99,
+     "name": "whoosh_up",
+     "gain": -12
+    },
+    {
+     "t": 15.99,
+     "name": "traffic_loop",
+     "gain": -14,
+     "dur": 5.086,
+     "pan": "circle"
+    }
+   ]
+  },
+  {
+   "name": "b03_inserts",
+   "beat": 3,
+   "start": 21.076,
+   "dur": 5.304,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Inserts: the rumpled duvet; one pillow in the road; a bedside lamp plugged into nothing.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 23.77,
+     "name": "car_pass",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "name": "b04_phone",
+   "beat": 4,
+   "start": 26.38,
+   "dur": 4.011,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "MCU: phone face-up on his chest, rising and falling. Battery zooms in: red, 3%. Low-battery chime.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 29.141,
+     "name": "low_battery",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "name": "b05_taxi",
+   "beat": 5,
+   "start": 30.391,
+   "dur": 3.886,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Street level: a taxi pulls up and stops beside the bed. The driver stares.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 30.491,
+     "name": "car_approach_brake",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "name": "b05_stare",
+   "beat": 5,
+   "start": 34.277,
+   "dur": 2.25,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Reaction cuts: the driver stares; Jonah, head on the pillow, stares back.",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b05_selfie",
+   "beat": 5,
+   "start": 36.527,
+   "dur": 4.249,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "He sits up, grabs the phone and in one motion snaps a selfie with the roundabout behind him. Peace sign without thinking.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 40.526,
+     "name": "shutter",
+     "gain": -6
+    },
+    {
+     "t": 36.827,
+     "name": "duvet_rustle",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "name": "b05_freeze",
+   "beat": 5,
+   "start": 40.776,
+   "dur": 1.6,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Freeze-frame on the peace-sign selfie, held one beat, slightly desaturated.",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b06_post",
+   "beat": 6,
+   "start": 42.376,
+   "dur": 3.64,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Close-up on his thumb: taps POST, refreshes, checks for likes, then swipes up the feed.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 42.886,
+     "name": "tap",
+     "gain": -10
+    },
+    {
+     "t": 43.786,
+     "name": "refresh",
+     "gain": -14
+    },
+    {
+     "t": 45.706,
+     "name": "swipe",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "name": "b06_lurch",
+   "beat": 6,
+   "start": 46.016,
+   "dur": 8.326,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Wide: the bed lurches forward one stride; its front legs drop off the kerb. A taxi swerves round, horn blaring, driver shaking a fist. Jonah grabs the headboard.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 46.436,
+     "name": "bed_scrape",
+     "gain": -6
+    },
+    {
+     "t": 48.349,
+     "name": "thunk",
+     "gain": -4
+    },
+    {
+     "t": 49.568,
+     "name": "tyre_screech",
+     "gain": -10
+    },
+    {
+     "t": 49.768,
+     "name": "long_horn",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "name": "b07_test",
+   "beat": 7,
+   "start": 54.342,
+   "dur": 2.593,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Close: his wide eyes go from the phone to the road and back. He holds the phone away; his thumb shakes as it moves up. Swipe.",
+   "ambience": null,
+   "music": {
+    "cue": "tense_note",
+    "at": 0.1,
+    "len": 4.793
+   },
+   "sfx": [
+    {
+     "t": 55.804,
+     "name": "swipe",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "name": "b07_lane",
+   "beat": 7,
+   "start": 56.935,
+   "dur": 8.984,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Wide: the bed slides another stride into the next lane. A van brakes hard. The driver leans out: \"Stop!\" Jonah drops the phone. The bed stops.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 57.203,
+     "name": "bed_scrape",
+     "gain": -6
+    },
+    {
+     "t": 57.703,
+     "name": "van_brake",
+     "gain": -6
+    },
+    {
+     "t": 63.014,
+     "name": "phone_drop_duvet",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "name": "b08_wide",
+   "beat": 8,
+   "start": 65.919,
+   "dur": 6.645,
+   "transIn": "whip",
+   "transDur": 0.4,
+   "desc": "Whip pan across the roundabout: a second bed. A woman in a dressing gown, towel on her head, holds her phone at arm's length between two fingers.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 65.919,
+     "name": "whip",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "name": "b08_woman1",
+   "beat": 8,
+   "start": 72.564,
+   "dur": 1.488,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b08_jonah1",
+   "beat": 8,
+   "start": 74.052,
+   "dur": 1.465,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b08_woman2",
+   "beat": 8,
+   "start": 75.517,
+   "dur": 1.813,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b08_jonah2",
+   "beat": 8,
+   "start": 77.33,
+   "dur": 1.354,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b08_woman3",
+   "beat": 8,
+   "start": 78.684,
+   "dur": 1.397,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b08_facedown",
+   "beat": 8,
+   "start": 80.081,
+   "dur": 2.6,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "He looks down: his thumb is resting on the screen. He slowly lowers the phone face down on the duvet.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 81.981,
+     "name": "phone_facedown",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "name": "b09_montage",
+   "beat": 9,
+   "start": 82.681,
+   "dur": 7.927,
+   "transIn": "black",
+   "transDur": 0.6,
+   "desc": "Church clock hits 7:00, one bell. Quick cuts: a man asleep and snoring in a bed in the shopping-centre fountain; a car park; a football pitch.",
+   "ambience": null,
+   "music": {
+    "cue": "plucky",
+    "at": 1.2,
+    "len": 7.927
+   },
+   "sfx": [
+    {
+     "t": 83.281,
+     "name": "church_bell",
+     "gain": -8
+    },
+    {
+     "t": 86.405,
+     "name": "fountain",
+     "gain": -14,
+     "dur": 1.9
+    },
+    {
+     "t": 87.005,
+     "name": "snore",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "name": "b09_split",
+   "beat": 9,
+   "start": 90.608,
+   "dur": 6.298,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Split screen: she wakes in a field with a cow staring; he wakes outside a petrol station. Both reach for the empty side of the bed, then look at each other's half. 11 KM.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 91.984,
+     "name": "cow_moo",
+     "gain": -16
+    },
+    {
+     "t": 96.096,
+     "name": "text_pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "name": "b10_rule",
+   "beat": 10,
+   "start": 96.906,
+   "dur": 10.462,
+   "transIn": "dissolve",
+   "transDur": 0.5,
+   "desc": "Diagram on cream: a thumb swipes up, a footprint appears, a step. Swipe, step. Then the direction arrow bends, steered by an app icon on a puppeteer's string. Music cuts on \"The feed decided.\"",
+   "ambience": null,
+   "music": {
+    "cue": "rule",
+    "at": 0,
+    "stopAt": 8.408
+   },
+   "sfx": [
+    {
+     "t": 99.056,
+     "name": "swipe_soft",
+     "gain": -14
+    },
+    {
+     "t": 99.456,
+     "name": "step_pop",
+     "gain": -12
+    },
+    {
+     "t": 100.256,
+     "name": "swipe_soft",
+     "gain": -14
+    },
+    {
+     "t": 100.656,
+     "name": "step_pop",
+     "gain": -12
+    },
+    {
+     "t": 101.456,
+     "name": "swipe_soft",
+     "gain": -14
+    },
+    {
+     "t": 101.856,
+     "name": "step_pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "name": "b11_screentime",
+   "beat": 11,
+   "start": 107.368,
+   "dur": 13.283,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Close-up on the screen: SCREEN TIME 4h 12m. The number stretches into a road-map line snaking across the city, red pin at the roundabout. His face lit blue.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 114.578,
+     "name": "map_draw",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "name": "b12_dies",
+   "beat": 12,
+   "start": 120.651,
+   "dur": 3.916,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "His face lit blue by the screen. The screen flickers and goes black; his face drops into darkness. He looks at it, then shrugs one shoulder, half relieved.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 121.201,
+     "name": "power_down",
+     "gain": -10
+    },
+    {
+     "t": 121.551,
+     "name": "city_quiet",
+     "gain": -22,
+     "dur": 3.2
+    }
+   ]
+  },
+  {
+   "name": "b13_climb",
+   "beat": 13,
+   "start": 124.567,
+   "dur": 3.631,
+   "transIn": "black",
+   "transDur": 0.8,
+   "desc": "Flat daylight. Jonah climbs out of the bed, steps back onto the grass of the island and looks down; the camera tilts down with him.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 125.467,
+     "name": "duvet_rustle",
+     "gain": -14
+    },
+    {
+     "t": 126.167,
+     "name": "bare_steps",
+     "gain": -14,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "name": "b13_trail",
+   "beat": 13,
+   "start": 128.198,
+   "dur": 9.487,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "High angle: on the pavement a trail of small glowing cyan rectangles stretches away from the roundabout, one after another, like footprints.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 129.102,
+     "name": "print_shimmer",
+     "gain": -14
+    },
+    {
+     "t": 130.925,
+     "name": "tinny_bed",
+     "gain": -24,
+     "dur": 6.76
+    }
+   ]
+  },
+  {
+   "name": "b13_clips",
+   "beat": 13,
+   "start": 137.685,
+   "dur": 7.652,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Push in on three prints: a dog sliding off a sofa; a man taking a bite of a sandwich and giving a thumbs up; a person pointing angrily at the camera.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 137.989,
+     "name": "tinny_dog",
+     "gain": -16
+    },
+    {
+     "t": 140.047,
+     "name": "tinny_crunch",
+     "gain": -16
+    },
+    {
+     "t": 142.13,
+     "name": "tinny_rant",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "name": "b14_cape",
+   "beat": 14,
+   "start": 145.337,
+   "dur": 2.3,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "He pulls the duvet off the bed and wraps it round his shoulders like a cape.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 145.637,
+     "name": "duvet_whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "name": "b14_walk",
+   "beat": 14,
+   "start": 147.637,
+   "dur": 6.8,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Side tracking shot, left to right: eyes down on the prints the whole time, hunched like someone looking at a phone. He steps over a fallen bin, walks past a shop window without looking up, and straight through a hedge.",
+   "ambience": null,
+   "music": {
+    "cue": "walk_sparse",
+    "at": 0,
+    "len": 16.8
+   },
+   "sfx": [
+    {
+     "t": 147.637,
+     "name": "bare_steps",
+     "gain": -14,
+     "dur": 6.8
+    },
+    {
+     "t": 150.837,
+     "name": "bin_step",
+     "gain": -16
+    },
+    {
+     "t": 154.237,
+     "name": "hedge_rustle",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "name": "b15_six",
+   "beat": 15,
+   "start": 154.437,
+   "dur": 4.856,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "A fast blur of dozens of prints passing under his feet. Six light up brighter as he passes — a recipe, a rusty knife being restored, a cliff dive. The rest stay dim.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 154.437,
+     "name": "blur_rush",
+     "gain": -12
+    },
+    {
+     "t": 155.437,
+     "name": "ping",
+     "gain": -18
+    },
+    {
+     "t": 156.337,
+     "name": "ping",
+     "gain": -18
+    },
+    {
+     "t": 157.237,
+     "name": "ping",
+     "gain": -18
+    },
+    {
+     "t": 158.037,
+     "name": "ping",
+     "gain": -18
+    },
+    {
+     "t": 158.837,
+     "name": "ping",
+     "gain": -18
+    },
+    {
+     "t": 159.537,
+     "name": "ping",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "name": "b16_loops",
+   "beat": 16,
+   "start": 159.293,
+   "dur": 9.505,
+   "transIn": "dissolve",
+   "transDur": 0.5,
+   "desc": "Crane up to a high map view: the glowing trail lights up in tangled loops round the same four blocks, like a toddler's drawing. 31 KM TRAVELLED, then a straight dotted line to his flat: 4 KM.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 159.493,
+     "name": "whoosh_up",
+     "gain": -14
+    },
+    {
+     "t": 167.778,
+     "name": "sad_piano_note",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "name": "b17_drift",
+   "beat": 17,
+   "start": 168.798,
+   "dur": 10.026,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Ground level. He turns a corner and stops: an old launderette with a flickering sign. Night-blue creeps in though it's daytime. The pavement is buried in prints like a snowdrift; he wades in up to his shins.",
+   "ambience": null,
+   "music": {
+    "cue": "drone_cold",
+    "at": 0.5,
+    "len": 22.026
+   },
+   "sfx": [
+    {
+     "t": 169.098,
+     "name": "sign_buzz",
+     "gain": -20,
+     "dur": 10.026
+    },
+    {
+     "t": 171.686,
+     "name": "noise_wall",
+     "gain": -22,
+     "dur": 10.026,
+     "ramp": true
+    }
+   ]
+  },
+  {
+   "name": "b17_dark",
+   "beat": 17,
+   "start": 178.824,
+   "dur": 2.923,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Close-ups of prints, darker and colder: grey floodwater rising past a car, smoke over a skyline, a medical scan.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 178.824,
+     "name": "noise_wall",
+     "gain": -16,
+     "dur": 2.923
+    }
+   ]
+  },
+  {
+   "name": "b18_still",
+   "beat": 18,
+   "start": 181.747,
+   "dur": 8.011,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "He stands still in the pile, duvet round him. People pass behind and give him a wide berth. Slow push in on his face, eyes glassy. The noise drops out on \"So he'd kept scrolling.\"",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 181.747,
+     "name": "noise_wall",
+     "gain": -14,
+     "dur": 5.29,
+     "cutAtEnd": true
+    },
+    {
+     "t": 182.247,
+     "name": "passers_steps",
+     "gain": -20,
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "name": "b19_kneel",
+   "beat": 19,
+   "start": 189.758,
+   "dur": 5.183,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "His eyes catch one print that isn't moving. He kneels and brushes the others aside with his hand.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 190.958,
+     "name": "kneel",
+     "gain": -16
+    },
+    {
+     "t": 191.958,
+     "name": "brush_prints",
+     "gain": -12
+    },
+    {
+     "t": 192.758,
+     "name": "brush_prints",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "name": "b19_banner",
+   "beat": 19,
+   "start": 194.941,
+   "dur": 5.155,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Close-up: a plain grey notification banner. Mum: you awake?  1:12 AM.",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b20_memory",
+   "beat": 20,
+   "start": 200.096,
+   "dur": 5.761,
+   "transIn": "flash",
+   "transDur": 0.5,
+   "desc": "Flashback in cold phone-blue: last night, Jonah in bed, face lit by the screen. The banner drops in from the top; his thumb flicks it away without slowing.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 200.096,
+     "name": "memory_flash",
+     "gain": -12
+    },
+    {
+     "t": 200.904,
+     "name": "notif_soft",
+     "gain": -16
+    },
+    {
+     "t": 204.223,
+     "name": "flick",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "name": "b20_cat",
+   "beat": 20,
+   "start": 205.857,
+   "dur": 2.788,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "The cat video starts. He smiles at it.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 206.753,
+     "name": "tinny_meow",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "name": "b20_catprint",
+   "beat": 20,
+   "start": 208.645,
+   "dur": 2.699,
+   "transIn": "flash",
+   "transDur": 0.35,
+   "desc": "Back on the pavement: the next print, one step on — the cat in the cardboard box, blinking. A cheerful tinny meow. Hold one uncomfortable second.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 209.245,
+     "name": "tinny_meow",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "name": "b20_split",
+   "beat": 20,
+   "start": 211.344,
+   "dur": 10.738,
+   "transIn": "flash",
+   "transDur": 0.4,
+   "desc": "Split screen: Jonah in bed, phone glow; Mum in her bed across the city, phone glow on her face. Both clocks read 1:12. Then a wide of the dark city: two tiny lights. Pull out until they're two dots. Silence, a faint clock tick.",
+   "ambience": "none",
+   "music": {
+    "cue": "silence",
+    "at": 0
+   },
+   "sfx": [
+    {
+     "t": 211.544,
+     "name": "clock_tick",
+     "gain": -20,
+     "dur": 10.438
+    }
+   ]
+  },
+  {
+   "name": "b21_signpost",
+   "beat": 21,
+   "start": 222.082,
+   "dur": 4.92,
+   "transIn": "flash",
+   "transDur": 0.45,
+   "desc": "Back to day. A street corner with a signpost: one arm points left to his street, the other right to hers. He looks left, looks right, turns right and starts jogging, the duvet flapping.",
+   "ambience": null,
+   "music": {
+    "cue": "warm_melody",
+    "at": 1.192,
+    "len": 34.92
+   },
+   "sfx": [
+    {
+     "t": 225.942,
+     "name": "jog_steps",
+     "gain": -14,
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "name": "b22_door",
+   "beat": 22,
+   "start": 227.002,
+   "dur": 2.8,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "He arrives at a small terraced house with a blue door. The door is wide open. He leans in.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 227.002,
+     "name": "jog_steps",
+     "gain": -14,
+     "dur": 1.4
+    },
+    {
+     "t": 228.802,
+     "name": "door_creak",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "name": "b22_gone",
+   "beat": 22,
+   "start": 229.802,
+   "dur": 6.281,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Through the hall into the bedroom: bare floor where the bed should be, carpet marks from its legs. Outside, very faint prints lead down the garden path; he crouches and cups his hands round one to shade it from the sun.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 231.101,
+     "name": "outdoor_birds",
+     "gain": -22,
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "name": "b23_photos",
+   "beat": 23,
+   "start": 236.083,
+   "dur": 13.413,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Inside his cupped hands: the print shows a photo of Jonah in a graduation cap. Next: Jonah on a beach squinting at the sun. Next: a blurry wedding photo, mid-blink. Next: the graduation photo again.",
+   "ambience": null,
+   "music": {
+    "cue": "warm_melody_soft"
+   },
+   "sfx": [
+    {
+     "t": 242.377,
+     "name": "soft_step",
+     "gain": -22
+    },
+    {
+     "t": 243.403,
+     "name": "soft_step",
+     "gain": -22
+    },
+    {
+     "t": 246.387,
+     "name": "soft_step",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "name": "b23_face",
+   "beat": 23,
+   "start": 249.496,
+   "dur": 3,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "His face, lit from below by the soft light of the prints. His expression slowly collapses. Hold. No music.",
+   "ambience": null,
+   "music": {
+    "cue": "silence",
+    "at": 0
+   },
+   "sfx": []
+  },
+  {
+   "name": "b24_stop",
+   "beat": 24,
+   "start": 252.496,
+   "dur": 5.586,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "He follows her short trail down the road. The last print sits at a bus stop sign: 14. Under the number, a small label: towards his side of town.",
+   "ambience": null,
+   "music": {
+    "cue": "warm_melody_return",
+    "at": 0.3,
+    "len": 15.586
+   },
+   "sfx": [
+    {
+     "t": 252.496,
+     "name": "bare_steps",
+     "gain": -16,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "name": "b25_reveal",
+   "beat": 25,
+   "start": 258.082,
+   "dur": 7.325,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Reveal: Mum's bed jammed under the bus shelter. She sits up in her cardigan, glasses on, newspaper on her knees, pen tapping the crossword. A paper cup of tea steams on the timetable ledge. A stranger walks away.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 258.582,
+     "name": "pen_tap",
+     "gain": -18,
+     "dur": 4
+    },
+    {
+     "t": 258.082,
+     "name": "street_day",
+     "gain": -24,
+     "dur": 7.325
+    }
+   ]
+  },
+  {
+   "name": "b25_pov",
+   "beat": 25,
+   "start": 265.407,
+   "dur": 3.386,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "She looks up. Slow pan up Jonah from her POV: bare feet, pyjama bottoms, duvet cape, a twig and three leaves in his hair.",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b26_a",
+   "beat": 26,
+   "start": 268.793,
+   "dur": 11.809,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Close two-shot, no music. \"You look terrible.\" \"The hedge,\" — he pulls a branch from his hair. \"Have you eaten?\" \"No.\" \"Thought so.\"",
+   "ambience": null,
+   "music": {
+    "cue": "silence",
+    "at": 0
+   },
+   "sfx": [
+    {
+     "t": 272.47,
+     "name": "twig_pull",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "name": "b26_b",
+   "beat": 26,
+   "start": 280.602,
+   "dur": 10.978,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "He sits down on the edge of her bed. Neither looks at the other. \"You messaged me.\" \"I did.\" \"At one.\" \"Mm.\" \"I was awake.\"",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 281.378,
+     "name": "bed_creak",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "name": "b26_c",
+   "beat": 26,
+   "start": 291.58,
+   "dur": 3.833,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "She takes her glasses off and looks at him. \"I know.\"",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 292.328,
+     "name": "glasses_fold",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "name": "b26_d",
+   "beat": 26,
+   "start": 295.413,
+   "dur": 3.987,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Wide from across the road: the two of them side by side under the shelter, looking ahead. Neither says anything else. Hold the silence.",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b27_room",
+   "beat": 27,
+   "start": 299.4,
+   "dur": 6.91,
+   "transIn": "black",
+   "transDur": 1,
+   "desc": "Night. Warm interior. Jonah lies in a single bed in his childhood bedroom. A faded football poster. A ceiling of plastic glow-in-the-dark stars, about half glowing.",
+   "ambience": null,
+   "music": {
+    "cue": "night_soft",
+    "at": 0.6,
+    "len": 9.91
+   },
+   "sfx": []
+  },
+  {
+   "name": "b27_phone",
+   "beat": 27,
+   "start": 306.31,
+   "dur": 2.565,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Downstairs: his phone plugged into a charger on the kitchen counter, screen dark.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 306.31,
+     "name": "fridge_hum",
+     "gain": -26,
+     "dur": 2.565
+    }
+   ]
+  },
+  {
+   "name": "b27_bored",
+   "beat": 27,
+   "start": 308.875,
+   "dur": 8.464,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Back to Jonah, staring at the ceiling, hands folded on his chest. He fidgets. His thumb twitches once — a swipe at nothing. He turns over, checks the clock, considers going down.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 309.275,
+     "name": "fridge_hum_far",
+     "gain": -30,
+     "dur": 3
+    },
+    {
+     "t": 310.475,
+     "name": "raindrop",
+     "gain": -20
+    },
+    {
+     "t": 310.975,
+     "name": "raindrop",
+     "gain": -20
+    },
+    {
+     "t": 311.775,
+     "name": "raindrop",
+     "gain": -20
+    },
+    {
+     "t": 312.293,
+     "name": "duvet_rustle",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "name": "b28_clock",
+   "beat": 28,
+   "start": 317.339,
+   "dur": 3.843,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Close-up on the bedside clock flipping to 1:12. Downstairs, a kettle clicks on and begins to rumble.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 317.889,
+     "name": "clock_flip",
+     "gain": -14
+    },
+    {
+     "t": 319.533,
+     "name": "kettle_click",
+     "gain": -12
+    },
+    {
+     "t": 319.733,
+     "name": "kettle_rumble",
+     "gain": -18,
+     "dur": 8
+    }
+   ]
+  },
+  {
+   "name": "b28_call",
+   "beat": 28,
+   "start": 321.182,
+   "dur": 8.197,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Jonah sits up. His mother calls from downstairs. \"Yeah.\" \"Come down, then.\" He walks down the dark stairs, one hand on the rail.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 321.482,
+     "name": "duvet_rustle",
+     "gain": -16
+    },
+    {
+     "t": 328.019,
+     "name": "stairs_creak",
+     "gain": -14,
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "name": "b28_kitchen",
+   "beat": 28,
+   "start": 329.379,
+   "dur": 5.193,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Kitchen: Mum at the table under a single warm lamp. Two mugs. She slides one across to his side before he sits.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 331.57,
+     "name": "mug_slide",
+     "gain": -14
+    },
+    {
+     "t": 329.379,
+     "name": "kettle_rumble",
+     "gain": -26,
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "name": "b29_talk",
+   "beat": 29,
+   "start": 334.572,
+   "dur": 7.794,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Wide from the doorway: the kitchen a small warm box in a dark house. Muffled warm murmur, the odd laugh. Thought bubbles: a round fat cat, the number 14 bus, a pharmacy cross.",
+   "ambience": null,
+   "music": {
+    "cue": "night_soft",
+    "at": 0,
+    "len": 15.794
+   },
+   "sfx": [
+    {
+     "t": 334.572,
+     "name": "murmur",
+     "gain": -20,
+     "dur": 19.794
+    },
+    {
+     "t": 336.908,
+     "name": "soft_laugh",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "name": "b29_buzz",
+   "beat": 29,
+   "start": 342.366,
+   "dur": 4.644,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "On the counter the phone vibrates. Neither of them moves.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 342.406,
+     "name": "phone_buzz",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "name": "b29_later",
+   "beat": 29,
+   "start": 347.01,
+   "dur": 12.843,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "\"Your phone,\" she said. \"I know.\" \"You're not checking?\" \"Later.\" She nods. They carry on talking. Slow push in.",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b30_morning",
+   "beat": 30,
+   "start": 359.853,
+   "dur": 12.986,
+   "transIn": "dissolve",
+   "transDur": 1.6,
+   "desc": "Morning light. Jonah asleep, head on his arm at the kitchen table, a blanket now over his shoulders. Mum's chair is empty. On the counter the phone lights up and buzzes once. Nobody moves. The screen dims on its own. Then he wakes: his neck hurts, his mug is empty; hers still has tea in it.",
+   "ambience": null,
+   "music": {
+    "cue": "silence",
+    "at": 0
+   },
+   "sfx": [
+    {
+     "t": 359.853,
+     "name": "birdsong",
+     "gain": -20,
+     "dur": 24.986
+    },
+    {
+     "t": 360.853,
+     "name": "phone_buzz",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "name": "b30_phone",
+   "beat": 30,
+   "start": 372.839,
+   "dur": 2.332,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "The phone on the counter, screen dark.",
+   "ambience": null,
+   "music": null,
+   "sfx": []
+  },
+  {
+   "name": "b30_mugs",
+   "beat": 30,
+   "start": 375.171,
+   "dur": 11.255,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "A small smile. He takes both mugs to the sink and washes them.",
+   "ambience": null,
+   "music": null,
+   "sfx": [
+    {
+     "t": 382.218,
+     "name": "tap_water",
+     "gain": -16,
+     "dur": 4
+    },
+    {
+     "t": 383.218,
+     "name": "mug_clink",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "name": "b31_end",
+   "beat": 31,
+   "start": 386.426,
+   "dur": 3.6,
+   "transIn": "cut",
+   "transDur": 0,
+   "desc": "Cut to black. Small text: 6:04 AM. No sound.",
+   "ambience": "none",
+   "music": {
+    "cue": "silence",
+    "at": 0
+   },
+   "sfx": []
+  }
+ ],
+ "cues": [
+  {
+   "id": 0,
+   "text": "At 6:04 on Sunday morning, Jonah woke up to a bus horn.",
+   "speaker": "N",
+   "start": 1.296,
+   "dur": 5.712,
+   "file": "cue_000.wav"
+  },
+  {
+   "id": 1,
+   "text": "He opened his eyes. Sky. Pigeons. A traffic light, two metres from his face, turning amber.",
+   "speaker": "N",
+   "start": 7.582,
+   "dur": 7.778,
+   "file": "cue_001.wav"
+  },
+  {
+   "id": 2,
+   "text": "His bed was in the middle of the roundabout on Carver Road.",
+   "speaker": "N",
+   "start": 16.35,
+   "dur": 4.306,
+   "file": "cue_002.wav"
+  },
+  {
+   "id": 3,
+   "text": "His duvet was still on him. One pillow lay in the road.",
+   "speaker": "N",
+   "start": 21.148,
+   "dur": 4.112,
+   "file": "cue_003.wav"
+  },
+  {
+   "id": 4,
+   "text": "His phone rested on his chest. Three per cent battery.",
+   "speaker": "N",
+   "start": 26.684,
+   "dur": 3.077,
+   "file": "cue_004.wav"
+  },
+  {
+   "id": 5,
+   "text": "A taxi stopped beside him. The driver stared.",
+   "speaker": "N",
+   "start": 30.767,
+   "dur": 3.3,
+   "file": "cue_005.wav"
+  },
+  {
+   "id": 6,
+   "text": "Jonah stared back.",
+   "speaker": "N",
+   "start": 34.709,
+   "dur": 1.398,
+   "file": "cue_006.wav"
+  },
+  {
+   "id": 7,
+   "text": "Then, for reasons he couldn't explain, he took a photo.",
+   "speaker": "N",
+   "start": 36.751,
+   "dur": 3.675,
+   "file": "cue_007.wav"
+  },
+  {
+   "id": 8,
+   "text": "He posted it. Refreshed. Checked for likes.",
+   "speaker": "N",
+   "start": 42.636,
+   "dur": 2.82,
+   "file": "cue_008.wav"
+  },
+  {
+   "id": 9,
+   "text": "The bed moved.",
+   "speaker": "N",
+   "start": 46.536,
+   "dur": 0.879,
+   "file": "cue_009.wav"
+  },
+  {
+   "id": 10,
+   "text": "One stride.",
+   "speaker": "N",
+   "start": 48.099,
+   "dur": 0.793,
+   "file": "cue_010.wav"
+  },
+  {
+   "id": 11,
+   "text": "A taxi swerved around him, horn blaring. Jonah grabbed the headboard.",
+   "speaker": "N",
+   "start": 49.468,
+   "dur": 4.454,
+   "file": "cue_011.wav"
+  },
+  {
+   "id": 12,
+   "text": "He swiped again.",
+   "speaker": "N",
+   "start": 55.654,
+   "dur": 0.931,
+   "file": "cue_012.wav"
+  },
+  {
+   "id": 13,
+   "text": "Another stride. Into the next lane.",
+   "speaker": "N",
+   "start": 57.303,
+   "dur": 2.124,
+   "file": "cue_013.wav"
+  },
+  {
+   "id": 14,
+   "text": "\"Stop!\"",
+   "speaker": "DRIVER",
+   "start": 59.967,
+   "dur": 0.477,
+   "file": "cue_014.wav"
+  },
+  {
+   "id": 15,
+   "text": "the driver shouted.",
+   "speaker": "N",
+   "start": 60.876,
+   "dur": 1.076,
+   "file": "cue_015.wav"
+  },
+  {
+   "id": 16,
+   "text": "Jonah dropped the phone. The bed stopped.",
+   "speaker": "N",
+   "start": 62.564,
+   "dur": 2.725,
+   "file": "cue_016.wav"
+  },
+  {
+   "id": 17,
+   "text": "Across the roundabout, a woman was sitting up in her own bed, holding her phone.",
+   "speaker": "N",
+   "start": 66.487,
+   "dur": 5.797,
+   "file": "cue_017.wav"
+  },
+  {
+   "id": 18,
+   "text": "\"You too?\"",
+   "speaker": "WOMAN",
+   "start": 72.904,
+   "dur": 0.903,
+   "file": "cue_018.wav"
+  },
+  {
+   "id": 19,
+   "text": "Jonah nodded.",
+   "speaker": "N",
+   "start": 74.356,
+   "dur": 0.951,
+   "file": "cue_019.wav"
+  },
+  {
+   "id": 20,
+   "text": "\"Don't touch the screen.\"",
+   "speaker": "WOMAN",
+   "start": 75.745,
+   "dur": 1.375,
+   "file": "cue_020.wav"
+  },
+  {
+   "id": 21,
+   "text": "\"I wasn't.\"",
+   "speaker": "JONAH",
+   "start": 77.558,
+   "dur": 0.916,
+   "file": "cue_021.wav"
+  },
+  {
+   "id": 22,
+   "text": "\"You were.\"",
+   "speaker": "WOMAN",
+   "start": 78.988,
+   "dur": 0.918,
+   "file": "cue_022.wav"
+  },
+  {
+   "id": 23,
+   "text": "By seven, the whole city knew. Beds were appearing in fountains, car parks, football pitches.",
+   "speaker": "N",
+   "start": 83.641,
+   "dur": 6.722,
+   "file": "cue_023.wav"
+  },
+  {
+   "id": 24,
+   "text": "Two people who'd gone to sleep back to back had woken up eleven kilometres apart.",
+   "speaker": "N",
+   "start": 90.984,
+   "dur": 5.012,
+   "file": "cue_024.wav"
+  },
+  {
+   "id": 25,
+   "text": "The rule was simple. Every swipe from the night before had moved you one step.",
+   "speaker": "N",
+   "start": 97.354,
+   "dur": 4.806,
+   "file": "cue_025.wav"
+  },
+  {
+   "id": 26,
+   "text": "The direction wasn't yours to choose. The feed decided.",
+   "speaker": "N",
+   "start": 102.88,
+   "dur": 3.648,
+   "file": "cue_026.wav"
+  },
+  {
+   "id": 27,
+   "text": "Jonah checked his screen time.",
+   "speaker": "N",
+   "start": 107.744,
+   "dur": 2.11,
+   "file": "cue_027.wav"
+  },
+  {
+   "id": 28,
+   "text": "Four hours and twelve minutes.",
+   "speaker": "N",
+   "start": 110.502,
+   "dur": 2.799,
+   "file": "cue_028.wav"
+  },
+  {
+   "id": 29,
+   "text": "It had always been a number. This morning, it was thirty-one kilometres.",
+   "speaker": "N",
+   "start": 114.021,
+   "dur": 6,
+   "file": "cue_029.wav"
+  },
+  {
+   "id": 30,
+   "text": "His phone died.",
+   "speaker": "N",
+   "start": 121.651,
+   "dur": 1.096,
+   "file": "cue_030.wav"
+  },
+  {
+   "id": 31,
+   "text": "He climbed out of bed and started walking home.",
+   "speaker": "N",
+   "start": 125.239,
+   "dur": 2.819,
+   "file": "cue_031.wav"
+  },
+  {
+   "id": 32,
+   "text": "That's when he noticed the prints.",
+   "speaker": "N",
+   "start": 128.502,
+   "dur": 1.775,
+   "file": "cue_032.wav"
+  },
+  {
+   "id": 33,
+   "text": "Small glowing rectangles on the ground, one for every swipe. Each still playing what he'd watched.",
+   "speaker": "N",
+   "start": 130.925,
+   "dur": 6.55,
+   "file": "cue_033.wav"
+  },
+  {
+   "id": 34,
+   "text": "A dog falling off a sofa. A man reviewing a sandwich. A stranger explaining why everyone else was wrong.",
+   "speaker": "N",
+   "start": 137.989,
+   "dur": 6.928,
+   "file": "cue_034.wav"
+  },
+  {
+   "id": 35,
+   "text": "Jonah recognised maybe six.",
+   "speaker": "N",
+   "start": 155.669,
+   "dur": 3.134,
+   "file": "cue_035.wav"
+  },
+  {
+   "id": 36,
+   "text": "The prints looped around the same streets, again and again. He'd travelled thirty-one kilometres to end up four from home.",
+   "speaker": "N",
+   "start": 159.965,
+   "dur": 7.713,
+   "file": "cue_036.wav"
+  },
+  {
+   "id": 37,
+   "text": "Outside the old launderette on Pell Street, the prints were piled thick. Most were from around two in the morning.",
+   "speaker": "N",
+   "start": 169.686,
+   "dur": 8.928,
+   "file": "cue_037.wav"
+  },
+  {
+   "id": 38,
+   "text": "Floods. A war. A hospital scan.",
+   "speaker": "N",
+   "start": 179.128,
+   "dur": 2.269,
+   "file": "cue_038.wav"
+  },
+  {
+   "id": 39,
+   "text": "He remembered watching them. He hadn't known what to do with any of it. So he'd kept scrolling.",
+   "speaker": "N",
+   "start": 182.563,
+   "dur": 5.935,
+   "file": "cue_039.wav"
+  },
+  {
+   "id": 40,
+   "text": "Then he saw a grey message banner.",
+   "speaker": "N",
+   "start": 190.782,
+   "dur": 4.019,
+   "file": "cue_040.wav"
+  },
+  {
+   "id": 41,
+   "text": "Mum — 1:12 a.m.",
+   "speaker": "N",
+   "start": 195.325,
+   "dur": 2.192,
+   "file": "cue_041.wav"
+  },
+  {
+   "id": 42,
+   "text": "You awake?",
+   "speaker": "MUM",
+   "start": 198.165,
+   "dur": 1.301,
+   "file": "cue_042.wav"
+  },
+  {
+   "id": 43,
+   "text": "He remembered reading it.",
+   "speaker": "N",
+   "start": 200.704,
+   "dur": 1.597,
+   "file": "cue_043.wav"
+  },
+  {
+   "id": 44,
+   "text": "He'd thought, I'll reply in the morning.",
+   "speaker": "N",
+   "start": 202.913,
+   "dur": 2.664,
+   "file": "cue_044.wav"
+  },
+  {
+   "id": 45,
+   "text": "Then a cat appeared in a box.",
+   "speaker": "N",
+   "start": 206.153,
+   "dur": 2.142,
+   "file": "cue_045.wav"
+  },
+  {
+   "id": 46,
+   "text": "He'd watched the cat.",
+   "speaker": "N",
+   "start": 209.165,
+   "dur": 1.269,
+   "file": "cue_046.wav"
+  },
+  {
+   "id": 47,
+   "text": "His mother had been awake. So had he. Same city, same minute, both lying in the dark, looking at screens.",
+   "speaker": "N",
+   "start": 212.016,
+   "dur": 8.526,
+   "file": "cue_047.wav"
+  },
+  {
+   "id": 48,
+   "text": "He turned toward her house.",
+   "speaker": "N",
+   "start": 223.474,
+   "dur": 2.268,
+   "file": "cue_048.wav"
+  },
+  {
+   "id": 49,
+   "text": "Her bed was gone. A trail of prints ran from her front door toward the bus stop.",
+   "speaker": "N",
+   "start": 230.25,
+   "dur": 5.413,
+   "file": "cue_049.wav"
+  },
+  {
+   "id": 50,
+   "text": "They weren't videos. They were photographs of Jonah.",
+   "speaker": "N",
+   "start": 236.683,
+   "dur": 3.598,
+   "file": "cue_050.wav"
+  },
+  {
+   "id": 51,
+   "text": "Graduation. The beach. His cousin's wedding, caught mid-blink. The same pictures repeated over and over.",
+   "speaker": "N",
+   "start": 241.073,
+   "dur": 8.283,
+   "file": "cue_051.wav"
+  },
+  {
+   "id": 52,
+   "text": "His mother's trail ended at the number 14 bus stop.",
+   "speaker": "N",
+   "start": 253.456,
+   "dur": 4.136,
+   "file": "cue_052.wav"
+  },
+  {
+   "id": 53,
+   "text": "She was sitting up in her bed beneath the shelter, doing a crossword. Someone had brought her tea.",
+   "speaker": "N",
+   "start": 258.754,
+   "dur": 6.513,
+   "file": "cue_053.wav"
+  },
+  {
+   "id": 54,
+   "text": "She looked at him.",
+   "speaker": "N",
+   "start": 265.559,
+   "dur": 1.414,
+   "file": "cue_054.wav"
+  },
+  {
+   "id": 55,
+   "text": "\"You look terrible.\"",
+   "speaker": "MUM",
+   "start": 269.257,
+   "dur": 1.212,
+   "file": "cue_055.wav"
+  },
+  {
+   "id": 56,
+   "text": "\"The hedge,\"",
+   "speaker": "JONAH",
+   "start": 271.009,
+   "dur": 0.729,
+   "file": "cue_056.wav"
+  },
+  {
+   "id": 57,
+   "text": "Jonah said, pulling a branch from his hair.",
+   "speaker": "N",
+   "start": 272.17,
+   "dur": 3.025,
+   "file": "cue_057.wav"
+  },
+  {
+   "id": 58,
+   "text": "\"Have you eaten?\"",
+   "speaker": "MUM",
+   "start": 275.915,
+   "dur": 1.027,
+   "file": "cue_058.wav"
+  },
+  {
+   "id": 59,
+   "text": "\"No.\"",
+   "speaker": "JONAH",
+   "start": 277.482,
+   "dur": 0.661,
+   "file": "cue_059.wav"
+  },
+  {
+   "id": 60,
+   "text": "\"Thought so.\"",
+   "speaker": "MUM",
+   "start": 278.719,
+   "dur": 1.463,
+   "file": "cue_060.wav"
+  },
+  {
+   "id": 61,
+   "text": "He sat beside her.",
+   "speaker": "N",
+   "start": 280.978,
+   "dur": 1.606,
+   "file": "cue_061.wav"
+  },
+  {
+   "id": 62,
+   "text": "\"You messaged me.\"",
+   "speaker": "JONAH",
+   "start": 283.376,
+   "dur": 1.356,
+   "file": "cue_062.wav"
+  },
+  {
+   "id": 63,
+   "text": "\"I did.\"",
+   "speaker": "MUM",
+   "start": 285.308,
+   "dur": 0.827,
+   "file": "cue_063.wav"
+  },
+  {
+   "id": 64,
+   "text": "\"At one.\"",
+   "speaker": "JONAH",
+   "start": 286.747,
+   "dur": 0.895,
+   "file": "cue_064.wav"
+  },
+  {
+   "id": 65,
+   "text": "\"Mm.\"",
+   "speaker": "MUM",
+   "start": 288.218,
+   "dur": 0.975,
+   "file": "cue_065.wav"
+  },
+  {
+   "id": 66,
+   "text": "\"I was awake.\"",
+   "speaker": "JONAH",
+   "start": 290.057,
+   "dur": 1.103,
+   "file": "cue_066.wav"
+  },
+  {
+   "id": 67,
+   "text": "She looked at him.",
+   "speaker": "N",
+   "start": 292.028,
+   "dur": 1.33,
+   "file": "cue_067.wav"
+  },
+  {
+   "id": 68,
+   "text": "\"I know.\"",
+   "speaker": "MUM",
+   "start": 294.366,
+   "dur": 0.697,
+   "file": "cue_068.wav"
+  },
+  {
+   "id": 69,
+   "text": "Neither said anything else.",
+   "speaker": "N",
+   "start": 295.933,
+   "dur": 1.647,
+   "file": "cue_069.wav"
+  },
+  {
+   "id": 70,
+   "text": "That night, Jonah stayed in his old room, beneath the glow-in-the-dark stars he'd stuck up when he was nine.",
+   "speaker": "N",
+   "start": 300.296,
+   "dur": 5.804,
+   "file": "cue_070.wav"
+  },
+  {
+   "id": 71,
+   "text": "His phone charged downstairs.",
+   "speaker": "N",
+   "start": 306.686,
+   "dur": 1.769,
+   "file": "cue_071.wav"
+  },
+  {
+   "id": 72,
+   "text": "He was bored. Properly bored. He turned over, checked the clock, and considered going down to get it.",
+   "speaker": "N",
+   "start": 310.043,
+   "dur": 6.176,
+   "file": "cue_072.wav"
+  },
+  {
+   "id": 73,
+   "text": "At 1:12, the kettle clicked on.",
+   "speaker": "N",
+   "start": 318.147,
+   "dur": 2.755,
+   "file": "cue_073.wav"
+  },
+  {
+   "id": 74,
+   "text": "\"You're awake?\"",
+   "speaker": "MUM",
+   "start": 321.918,
+   "dur": 1.286,
+   "file": "cue_074.wav"
+  },
+  {
+   "id": 75,
+   "text": "his mother called.",
+   "speaker": "N",
+   "start": 323.636,
+   "dur": 1.061,
+   "file": "cue_075.wav"
+  },
+  {
+   "id": 76,
+   "text": "\"Yeah.\"",
+   "speaker": "JONAH",
+   "start": 325.345,
+   "dur": 0.418,
+   "file": "cue_076.wav"
+  },
+  {
+   "id": 77,
+   "text": "\"Come down, then.\"",
+   "speaker": "MUM",
+   "start": 326.411,
+   "dur": 1.008,
+   "file": "cue_077.wav"
+  },
+  {
+   "id": 78,
+   "text": "She was at the kitchen table with two mugs. She'd already made his.",
+   "speaker": "N",
+   "start": 329.827,
+   "dur": 4.325,
+   "file": "cue_078.wav"
+  },
+  {
+   "id": 79,
+   "text": "They talked about the neighbour's fat cat. The number 14. Whether the bus still stopped by the chemist.",
+   "speaker": "N",
+   "start": 335.308,
+   "dur": 6.778,
+   "file": "cue_079.wav"
+  },
+  {
+   "id": 80,
+   "text": "His phone vibrated downstairs.",
+   "speaker": "N",
+   "start": 342.806,
+   "dur": 2.147,
+   "file": "cue_080.wav"
+  },
+  {
+   "id": 81,
+   "text": "Neither moved.",
+   "speaker": "N",
+   "start": 345.745,
+   "dur": 0.915,
+   "file": "cue_081.wav"
+  },
+  {
+   "id": 82,
+   "text": "\"Your phone,\"",
+   "speaker": "MUM",
+   "start": 347.458,
+   "dur": 0.813,
+   "file": "cue_082.wav"
+  },
+  {
+   "id": 83,
+   "text": "she said.",
+   "speaker": "N",
+   "start": 348.667,
+   "dur": 1.159,
+   "file": "cue_083.wav"
+  },
+  {
+   "id": 84,
+   "text": "\"I know.\"",
+   "speaker": "JONAH",
+   "start": 350.474,
+   "dur": 0.555,
+   "file": "cue_084.wav"
+  },
+  {
+   "id": 85,
+   "text": "\"You're not checking?\"",
+   "speaker": "MUM",
+   "start": 351.677,
+   "dur": 1.733,
+   "file": "cue_085.wav"
+  },
+  {
+   "id": 86,
+   "text": "\"Later.\"",
+   "speaker": "JONAH",
+   "start": 354.13,
+   "dur": 0.796,
+   "file": "cue_086.wav"
+  },
+  {
+   "id": 87,
+   "text": "She nodded.",
+   "speaker": "N",
+   "start": 355.574,
+   "dur": 0.765,
+   "file": "cue_087.wav"
+  },
+  {
+   "id": 88,
+   "text": "They carried on talking.",
+   "speaker": "N",
+   "start": 356.915,
+   "dur": 1.398,
+   "file": "cue_088.wav"
+  },
+  {
+   "id": 89,
+   "text": "In the morning, Jonah woke up at the kitchen table. His neck hurt. His mug was empty. His mother's still had tea in it.",
+   "speaker": "N",
+   "start": 363.253,
+   "dur": 9.166,
+   "file": "cue_089.wav"
+  },
+  {
+   "id": 90,
+   "text": "His phone was downstairs.",
+   "speaker": "N",
+   "start": 373.143,
+   "dur": 1.748,
+   "file": "cue_090.wav"
+  },
+  {
+   "id": 91,
+   "text": "He couldn't remember the last time he'd fallen asleep somewhere other than his bed.",
+   "speaker": "N",
+   "start": 375.619,
+   "dur": 4.807,
+   "file": "cue_091.wav"
+  },
+  {
+   "id": 92,
+   "text": "He took both mugs to the sink and washed them.",
+   "speaker": "N",
+   "start": 381.218,
+   "dur": 2.968,
+   "file": "cue_092.wav"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+# Every spoken line of the script, in order, exactly once.
+# Format: beat | speaker | subtitle text as written [| text sent to TTS when it must differ]
+# Speakers: N (narrator), JONAH, MUM, WOMAN, DRIVER
+# Consecutive N lines inside one beat are voiced as one take and split on pauses.
+1|N|At 6:04 on Sunday morning, Jonah woke up to a bus horn.|At six oh four on Sunday morning, Jonah woke up to a bus horn.
+2|N|He opened his eyes. Sky. Pigeons. A traffic light, two metres from his face, turning amber.
+3|N|His bed was in the middle of the roundabout on Carver Road.
+3|N|His duvet was still on him. One pillow lay in the road.
+4|N|His phone rested on his chest. Three per cent battery.
+5|N|A taxi stopped beside him. The driver stared.
+5|N|Jonah stared back.
+5|N|Then, for reasons he couldn't explain, he took a photo.
+6|N|He posted it. Refreshed. Checked for likes.
+6|N|The bed moved.
+6|N|One stride.
+6|N|A taxi swerved around him, horn blaring. Jonah grabbed the headboard.
+7|N|He swiped again.
+7|N|Another stride. Into the next lane.
+7|DRIVER|"Stop!"|Stop!
+7|N|the driver shouted.|The driver shouted.
+7|N|Jonah dropped the phone. The bed stopped.
+8|N|Across the roundabout, a woman was sitting up in her own bed, holding her phone.
+8|WOMAN|"You too?"|You too?
+8|N|Jonah nodded.
+8|WOMAN|"Don't touch the screen."|Don't touch the screen.
+8|JONAH|"I wasn't."|I wasn't.
+8|WOMAN|"You were."|You were.
+9|N|By seven, the whole city knew. Beds were appearing in fountains, car parks, football pitches.
+9|N|Two people who'd gone to sleep back to back had woken up eleven kilometres apart.
+10|N|The rule was simple. Every swipe from the night before had moved you one step.
+10|N|The direction wasn't yours to choose. The feed decided.
+11|N|Jonah checked his screen time.
+11|N|Four hours and twelve minutes.
+11|N|It had always been a number. This morning, it was thirty-one kilometres.
+12|N|His phone died.
+13|N|He climbed out of bed and started walking home.
+13|N|That's when he noticed the prints.
+13|N|Small glowing rectangles on the ground, one for every swipe. Each still playing what he'd watched.
+13|N|A dog falling off a sofa. A man reviewing a sandwich. A stranger explaining why everyone else was wrong.
+15|N|Jonah recognised maybe six.
+16|N|The prints looped around the same streets, again and again. He'd travelled thirty-one kilometres to end up four from home.
+17|N|Outside the old launderette on Pell Street, the prints were piled thick. Most were from around two in the morning.
+17|N|Floods. A war. A hospital scan.
+18|N|He remembered watching them. He hadn't known what to do with any of it. So he'd kept scrolling.
+19|N|Then he saw a grey message banner.
+19|N|Mum — 1:12 a.m.|Mum. One twelve A M.
+19|MUM|You awake?
+20|N|He remembered reading it.
+20|N|He'd thought, I'll reply in the morning.
+20|N|Then a cat appeared in a box.
+20|N|He'd watched the cat.
+20|N|His mother had been awake. So had he. Same city, same minute, both lying in the dark, looking at screens.
+21|N|He turned toward her house.
+22|N|Her bed was gone. A trail of prints ran from her front door toward the bus stop.
+23|N|They weren't videos. They were photographs of Jonah.
+23|N|Graduation. The beach. His cousin's wedding, caught mid-blink. The same pictures repeated over and over.
+24|N|His mother's trail ended at the number 14 bus stop.|His mother's trail ended at the number fourteen bus stop.
+25|N|She was sitting up in her bed beneath the shelter, doing a crossword. Someone had brought her tea.
+25|N|She looked at him.
+26|MUM|"You look terrible."|You look terrible.
+26|JONAH|"The hedge,"|The hedge.
+26|N|Jonah said, pulling a branch from his hair.
+26|MUM|"Have you eaten?"|Have you eaten?
+26|JONAH|"No."|No.
+26|MUM|"Thought so."|Thought so.
+26|N|He sat beside her.
+26|JONAH|"You messaged me."|You messaged me.
+26|MUM|"I did."|I did.
+26|JONAH|"At one."|At one.
+26|MUM|"Mm."|Mm.
+26|JONAH|"I was awake."|I was awake.
+26|N|She looked at him.
+26|MUM|"I know."|I know.
+26|N|Neither said anything else.
+27|N|That night, Jonah stayed in his old room, beneath the glow-in-the-dark stars he'd stuck up when he was nine.
+27|N|His phone charged downstairs.
+27|N|He was bored. Properly bored. He turned over, checked the clock, and considered going down to get it.
+28|N|At 1:12, the kettle clicked on.|At one twelve, the kettle clicked on.
+28|MUM|"You're awake?"|You're awake?
+28|N|his mother called.|His mother called.
+28|JONAH|"Yeah."|Yeah.
+28|MUM|"Come down, then."|Come down, then.
+28|N|She was at the kitchen table with two mugs. She'd already made his.
+29|N|They talked about the neighbour's fat cat. The number 14. Whether the bus still stopped by the chemist.|They talked about the neighbour's fat cat. The number fourteen. Whether the bus still stopped by the chemist.
+29|N|His phone vibrated downstairs.
+29|N|Neither moved.
+29|MUM|"Your phone,"|Your phone.
+29|N|she said.|She said.
+29|JONAH|"I know."|I know.
+29|MUM|"You're not checking?"|You're not checking?
+29|JONAH|"Later."|Later.
+29|N|She nodded.
+29|N|They carried on talking.
+30|N|In the morning, Jonah woke up at the kitchen table. His neck hurt. His mug was empty. His mother's still had tea in it.
+30|N|His phone was downstairs.
+30|N|He couldn't remember the last time he'd fallen asleep somewhere other than his bed.
+30|N|He took both mugs to the sink and washed them.

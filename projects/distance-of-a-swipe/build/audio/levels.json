@@ -1,0 +1,8 @@
+{
+ "master": {
+  "integrated_lufs": -16.01,
+  "true_peak_dbtp": -1.78,
+  "lra": 4.3
+ },
+ "stem_rms_dbfs": {
+  "voice": 

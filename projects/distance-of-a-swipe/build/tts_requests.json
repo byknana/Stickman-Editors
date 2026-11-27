@@ -1,0 +1,808 @@
+[
+{
+"index": 0,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "At six oh four on Sunday morning, Jonah woke up to a bus horn."
+}
+},
+{
+"index": 1,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "He opened his eyes. Sky. Pigeons. A traffic light, two metres from his face, turning amber."
+}
+},
+{
+"index": 2,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "His bed was in the middle of the roundabout on Carver Road. His duvet was still on him. One pillow lay in the road."
+}
+},
+{
+"index": 3,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "His phone rested on his chest. Three per cent battery."
+}
+},
+{
+"index": 4,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "A taxi stopped beside him. The driver stared. Jonah stared back. Then, for reasons he couldn't explain, he took a photo."
+}
+},
+{
+"index": 5,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "He posted it. Refreshed. Checked for likes. The bed moved. One stride. A taxi swerved around him, horn blaring. Jonah grabbed the headboard."
+}
+},
+{
+"index": 6,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "He swiped again. Another stride. Into the next lane."
+}
+},
+{
+"index": 7,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "1ad38ba4-9cc4-4f2f-9fde-b0fefdf67ae5",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Furious taxi driver shouting out of his car window. One loud sharp word.",
+"prompt": "Stop!"
+}
+},
+{
+"index": 8,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "The driver shouted. Jonah dropped the phone. The bed stopped."
+}
+},
+{
+"index": 9,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "Across the roundabout, a woman was sitting up in her own bed, holding her phone."
+}
+},
+{
+"index": 10,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "80914268-dfae-4f76-8306-36f2d55f58f8",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "British woman sitting in bed in traffic. Wary, blunt, urgent, slightly exasperated.",
+"prompt": "You too?"
+}
+},
+{
+"index": 11,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "Jonah nodded."
+}
+},
+{
+"index": 12,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "80914268-dfae-4f76-8306-36f2d55f58f8",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "British woman sitting in bed in traffic. Wary, blunt, urgent, slightly exasperated.",
+"prompt": "Don't touch the screen."
+}
+},
+{
+"index": 13,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Young British man, tired and flat, understated, a little sheepish. Natural, not theatrical.",
+"prompt": "I wasn't."
+}
+},
+{
+"index": 14,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "80914268-dfae-4f76-8306-36f2d55f58f8",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "British woman sitting in bed in traffic. Wary, blunt, urgent, slightly exasperated.",
+"prompt": "You were."
+}
+},
+{
+"index": 15,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Brisk, lightly amused British storyteller.",
+"prompt": "By seven, the whole city knew. Beds were appearing in fountains, car parks, football pitches. Two people who'd gone to sleep back to back had woken up eleven kilometres apart."
+}
+},
+{
+"index": 16,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Clear, matter-of-fact British storyteller explaining a rule.",
+"prompt": "The rule was simple. Every swipe from the night before had moved you one step. The direction wasn't yours to choose. The feed decided."
+}
+},
+{
+"index": 17,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "Jonah checked his screen time. Four hours and twelve minutes. It had always been a number. This morning, it was thirty-one kilometres."
+}
+},
+{
+"index": 18,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "His phone died."
+}
+},
+{
+"index": 19,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "He climbed out of bed and started walking home. That's when he noticed the prints. Small glowing rectangles on the ground, one for every swipe. Each still playing what he'd watched. A dog falling off a sofa. A man reviewing a sandwich. A stranger explaining why everyone else was wrong."
+}
+},
+{
+"index": 20,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "Jonah recognised maybe six."
+}
+},
+{
+"index": 21,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "The prints looped around the same streets, again and again. He'd travelled thirty-one kilometres to end up four from home."
+}
+},
+{
+"index": 22,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Quiet and heavy. Slow, low British storyteller, sober.",
+"prompt": "Outside the old launderette on Pell Street, the prints were piled thick. Most were from around two in the morning. Floods. A war. A hospital scan."
+}
+},
+{
+"index": 23,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Quiet, slow, regretful British storyteller.",
+"prompt": "He remembered watching them. He hadn't known what to do with any of it. So he'd kept scrolling."
+}
+},
+{
+"index": 24,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Quiet, slow, careful British storyteller.",
+"prompt": "Then he saw a grey message banner. Mum. One twelve A M."
+}
+},
+{
+"index": 25,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Soft, tentative, late at night, almost a whisper. A mother's text message.",
+"prompt": "You awake?"
+}
+},
+{
+"index": 26,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Very quiet, slow, tender, regretful British storyteller.",
+"prompt": "He remembered reading it. He'd thought, I'll reply in the morning. Then a cat appeared in a box. He'd watched the cat. His mother had been awake. So had he. Same city, same minute, both lying in the dark, looking at screens."
+}
+},
+{
+"index": 27,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "He turned toward her house."
+}
+},
+{
+"index": 28,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "Her bed was gone. A trail of prints ran from her front door toward the bus stop."
+}
+},
+{
+"index": 29,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Soft, slow, moved British storyteller, holding back emotion.",
+"prompt": "They weren't videos. They were photographs of Jonah. Graduation. The beach. His cousin's wedding, caught mid-blink. The same pictures repeated over and over."
+}
+},
+{
+"index": 30,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "His mother's trail ended at the number fourteen bus stop."
+}
+},
+{
+"index": 31,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "She was sitting up in her bed beneath the shelter, doing a crossword. Someone had brought her tea. She looked at him."
+}
+},
+{
+"index": 32,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Dry and fond, looking him up and down.",
+"prompt": "You look terrible."
+}
+},
+{
+"index": 33,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Deadpan, embarrassed explanation.",
+"prompt": "The hedge."
+}
+},
+{
+"index": 34,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Soft, dry, gentle British storyteller.",
+"prompt": "Jonah said, pulling a branch from his hair."
+}
+},
+{
+"index": 35,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm older British mother. Dry, gentle, few words, quietly affectionate. Unhurried.",
+"prompt": "Have you eaten?"
+}
+},
+{
+"index": 36,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Small, honest, a little guilty.",
+"prompt": "No."
+}
+},
+{
+"index": 37,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Dry, unsurprised, fond.",
+"prompt": "Thought so."
+}
+},
+{
+"index": 38,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Soft, dry, gentle British storyteller.",
+"prompt": "He sat beside her."
+}
+},
+{
+"index": 39,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Young British man, tired and flat, understated, a little sheepish. Natural, not theatrical.",
+"prompt": "You messaged me."
+}
+},
+{
+"index": 40,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm older British mother. Dry, gentle, few words, quietly affectionate. Unhurried.",
+"prompt": "I did."
+}
+},
+{
+"index": 41,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Young British man, tired and flat, understated, a little sheepish. Natural, not theatrical.",
+"prompt": "At one."
+}
+},
+{
+"index": 42,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "A short, noncommittal closed-mouth hum.",
+"prompt": "Mm."
+}
+},
+{
+"index": 43,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Quiet, admitting something. Small voice.",
+"prompt": "I was awake."
+}
+},
+{
+"index": 44,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Soft, dry, gentle British storyteller.",
+"prompt": "She looked at him."
+}
+},
+{
+"index": 45,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Very soft and tender. Knowing. A small pause before speaking.",
+"prompt": "I know."
+}
+},
+{
+"index": 46,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Soft, dry, gentle British storyteller.",
+"prompt": "Neither said anything else."
+}
+},
+{
+"index": 47,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "That night, Jonah stayed in his old room, beneath the glow-in-the-dark stars he'd stuck up when he was nine. His phone charged downstairs. He was bored. Properly bored. He turned over, checked the clock, and considered going down to get it."
+}
+},
+{
+"index": 48,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "At one twelve, the kettle clicked on."
+}
+},
+{
+"index": 49,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Gently calling up the stairs at night, a little surprised.",
+"prompt": "You're awake?"
+}
+},
+{
+"index": 50,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "His mother called."
+}
+},
+{
+"index": 51,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Called back quietly from upstairs, sleepy.",
+"prompt": "Yeah."
+}
+},
+{
+"index": 52,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, simple, calling up the stairs.",
+"prompt": "Come down, then."
+}
+},
+{
+"index": 53,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "She was at the kitchen table with two mugs. She'd already made his."
+}
+},
+{
+"index": 54,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "They talked about the neighbour's fat cat. The number fourteen. Whether the bus still stopped by the chemist. His phone vibrated downstairs. Neither moved."
+}
+},
+{
+"index": 55,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm older British mother. Dry, gentle, few words, quietly affectionate. Unhurried.",
+"prompt": "Your phone."
+}
+},
+{
+"index": 56,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "She said."
+}
+},
+{
+"index": 57,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Quiet, calm, unbothered. Easy and certain.",
+"prompt": "I know."
+}
+},
+{
+"index": 58,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm older British mother. Dry, gentle, few words, quietly affectionate. Unhurried.",
+"prompt": "You're not checking?"
+}
+},
+{
+"index": 59,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Quiet, content, certain.",
+"prompt": "Later."
+}
+},
+{
+"index": 60,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences.",
+"prompt": "She nodded. They carried on talking."
+}
+},
+{
+"index": 61,
+"params": {
+"model": "qwen_audio_tts",
+"voice_type": "preset",
+"voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+"language": "en",
+"format": "wav",
+"sample_rate": 48000,
+"instruction": "Soft, warm, slow morning tone. Gentle British storyteller.",
+"prompt": "In the morning, Jonah woke up at the kitchen table. His neck hurt. His mug was empty. His mother's still had tea in it. His phone was downstairs. He couldn't remember the last time he'd fallen asleep somewhere other than his bed. He took both mugs to the sink and washed them."
+}
+}
+]

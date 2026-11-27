@@ -1,0 +1,1246 @@
+{
+ "cues": [
+  {
+   "id": 0,
+   "beat": 1,
+   "speaker": "N",
+   "text": "At 6:04 on Sunday morning, Jonah woke up to a bus horn.",
+   "tts": "At six oh four on Sunday morning, Jonah woke up to a bus horn."
+  },
+  {
+   "id": 1,
+   "beat": 2,
+   "speaker": "N",
+   "text": "He opened his eyes. Sky. Pigeons. A traffic light, two metres from his face, turning amber.",
+   "tts": "He opened his eyes. Sky. Pigeons. A traffic light, two metres from his face, turning amber."
+  },
+  {
+   "id": 2,
+   "beat": 3,
+   "speaker": "N",
+   "text": "His bed was in the middle of the roundabout on Carver Road.",
+   "tts": "His bed was in the middle of the roundabout on Carver Road."
+  },
+  {
+   "id": 3,
+   "beat": 3,
+   "speaker": "N",
+   "text": "His duvet was still on him. One pillow lay in the road.",
+   "tts": "His duvet was still on him. One pillow lay in the road."
+  },
+  {
+   "id": 4,
+   "beat": 4,
+   "speaker": "N",
+   "text": "His phone rested on his chest. Three per cent battery.",
+   "tts": "His phone rested on his chest. Three per cent battery."
+  },
+  {
+   "id": 5,
+   "beat": 5,
+   "speaker": "N",
+   "text": "A taxi stopped beside him. The driver stared.",
+   "tts": "A taxi stopped beside him. The driver stared."
+  },
+  {
+   "id": 6,
+   "beat": 5,
+   "speaker": "N",
+   "text": "Jonah stared back.",
+   "tts": "Jonah stared back."
+  },
+  {
+   "id": 7,
+   "beat": 5,
+   "speaker": "N",
+   "text": "Then, for reasons he couldn't explain, he took a photo.",
+   "tts": "Then, for reasons he couldn't explain, he took a photo."
+  },
+  {
+   "id": 8,
+   "beat": 6,
+   "speaker": "N",
+   "text": "He posted it. Refreshed. Checked for likes.",
+   "tts": "He posted it. Refreshed. Checked for likes."
+  },
+  {
+   "id": 9,
+   "beat": 6,
+   "speaker": "N",
+   "text": "The bed moved.",
+   "tts": "The bed moved."
+  },
+  {
+   "id": 10,
+   "beat": 6,
+   "speaker": "N",
+   "text": "One stride.",
+   "tts": "One stride."
+  },
+  {
+   "id": 11,
+   "beat": 6,
+   "speaker": "N",
+   "text": "A taxi swerved around him, horn blaring. Jonah grabbed the headboard.",
+   "tts": "A taxi swerved around him, horn blaring. Jonah grabbed the headboard."
+  },
+  {
+   "id": 12,
+   "beat": 7,
+   "speaker": "N",
+   "text": "He swiped again.",
+   "tts": "He swiped again."
+  },
+  {
+   "id": 13,
+   "beat": 7,
+   "speaker": "N",
+   "text": "Another stride. Into the next lane.",
+   "tts": "Another stride. Into the next lane."
+  },
+  {
+   "id": 14,
+   "beat": 7,
+   "speaker": "DRIVER",
+   "text": "\"Stop!\"",
+   "tts": "Stop!"
+  },
+  {
+   "id": 15,
+   "beat": 7,
+   "speaker": "N",
+   "text": "the driver shouted.",
+   "tts": "The driver shouted."
+  },
+  {
+   "id": 16,
+   "beat": 7,
+   "speaker": "N",
+   "text": "Jonah dropped the phone. The bed stopped.",
+   "tts": "Jonah dropped the phone. The bed stopped."
+  },
+  {
+   "id": 17,
+   "beat": 8,
+   "speaker": "N",
+   "text": "Across the roundabout, a woman was sitting up in her own bed, holding her phone.",
+   "tts": "Across the roundabout, a woman was sitting up in her own bed, holding her phone."
+  },
+  {
+   "id": 18,
+   "beat": 8,
+   "speaker": "WOMAN",
+   "text": "\"You too?\"",
+   "tts": "You too?"
+  },
+  {
+   "id": 19,
+   "beat": 8,
+   "speaker": "N",
+   "text": "Jonah nodded.",
+   "tts": "Jonah nodded."
+  },
+  {
+   "id": 20,
+   "beat": 8,
+   "speaker": "WOMAN",
+   "text": "\"Don't touch the screen.\"",
+   "tts": "Don't touch the screen."
+  },
+  {
+   "id": 21,
+   "beat": 8,
+   "speaker": "JONAH",
+   "text": "\"I wasn't.\"",
+   "tts": "I wasn't."
+  },
+  {
+   "id": 22,
+   "beat": 8,
+   "speaker": "WOMAN",
+   "text": "\"You were.\"",
+   "tts": "You were."
+  },
+  {
+   "id": 23,
+   "beat": 9,
+   "speaker": "N",
+   "text": "By seven, the whole city knew. Beds were appearing in fountains, car parks, football pitches.",
+   "tts": "By seven, the whole city knew. Beds were appearing in fountains, car parks, football pitches."
+  },
+  {
+   "id": 24,
+   "beat": 9,
+   "speaker": "N",
+   "text": "Two people who'd gone to sleep back to back had woken up eleven kilometres apart.",
+   "tts": "Two people who'd gone to sleep back to back had woken up eleven kilometres apart."
+  },
+  {
+   "id": 25,
+   "beat": 10,
+   "speaker": "N",
+   "text": "The rule was simple. Every swipe from the night before had moved you one step.",
+   "tts": "The rule was simple. Every swipe from the night before had moved you one step."
+  },
+  {
+   "id": 26,
+   "beat": 10,
+   "speaker": "N",
+   "text": "The direction wasn't yours to choose. The feed decided.",
+   "tts": "The direction wasn't yours to choose. The feed decided."
+  },
+  {
+   "id": 27,
+   "beat": 11,
+   "speaker": "N",
+   "text": "Jonah checked his screen time.",
+   "tts": "Jonah checked his screen time."
+  },
+  {
+   "id": 28,
+   "beat": 11,
+   "speaker": "N",
+   "text": "Four hours and twelve minutes.",
+   "tts": "Four hours and twelve minutes."
+  },
+  {
+   "id": 29,
+   "beat": 11,
+   "speaker": "N",
+   "text": "It had always been a number. This morning, it was thirty-one kilometres.",
+   "tts": "It had always been a number. This morning, it was thirty-one kilometres."
+  },
+  {
+   "id": 30,
+   "beat": 12,
+   "speaker": "N",
+   "text": "His phone died.",
+   "tts": "His phone died."
+  },
+  {
+   "id": 31,
+   "beat": 13,
+   "speaker": "N",
+   "text": "He climbed out of bed and started walking home.",
+   "tts": "He climbed out of bed and started walking home."
+  },
+  {
+   "id": 32,
+   "beat": 13,
+   "speaker": "N",
+   "text": "That's when he noticed the prints.",
+   "tts": "That's when he noticed the prints."
+  },
+  {
+   "id": 33,
+   "beat": 13,
+   "speaker": "N",
+   "text": "Small glowing rectangles on the ground, one for every swipe. Each still playing what he'd watched.",
+   "tts": "Small glowing rectangles on the ground, one for every swipe. Each still playing what he'd watched."
+  },
+  {
+   "id": 34,
+   "beat": 13,
+   "speaker": "N",
+   "text": "A dog falling off a sofa. A man reviewing a sandwich. A stranger explaining why everyone else was wrong.",
+   "tts": "A dog falling off a sofa. A man reviewing a sandwich. A stranger explaining why everyone else was wrong."
+  },
+  {
+   "id": 35,
+   "beat": 15,
+   "speaker": "N",
+   "text": "Jonah recognised maybe six.",
+   "tts": "Jonah recognised maybe six."
+  },
+  {
+   "id": 36,
+   "beat": 16,
+   "speaker": "N",
+   "text": "The prints looped around the same streets, again and again. He'd travelled thirty-one kilometres to end up four from home.",
+   "tts": "The prints looped around the same streets, again and again. He'd travelled thirty-one kilometres to end up four from home."
+  },
+  {
+   "id": 37,
+   "beat": 17,
+   "speaker": "N",
+   "text": "Outside the old launderette on Pell Street, the prints were piled thick. Most were from around two in the morning.",
+   "tts": "Outside the old launderette on Pell Street, the prints were piled thick. Most were from around two in the morning."
+  },
+  {
+   "id": 38,
+   "beat": 17,
+   "speaker": "N",
+   "text": "Floods. A war. A hospital scan.",
+   "tts": "Floods. A war. A hospital scan."
+  },
+  {
+   "id": 39,
+   "beat": 18,
+   "speaker": "N",
+   "text": "He remembered watching them. He hadn't known what to do with any of it. So he'd kept scrolling.",
+   "tts": "He remembered watching them. He hadn't known what to do with any of it. So he'd kept scrolling."
+  },
+  {
+   "id": 40,
+   "beat": 19,
+   "speaker": "N",
+   "text": "Then he saw a grey message banner.",
+   "tts": "Then he saw a grey message banner."
+  },
+  {
+   "id": 41,
+   "beat": 19,
+   "speaker": "N",
+   "text": "Mum — 1:12 a.m.",
+   "tts": "Mum. One twelve A M."
+  },
+  {
+   "id": 42,
+   "beat": 19,
+   "speaker": "MUM",
+   "text": "You awake?",
+   "tts": "You awake?"
+  },
+  {
+   "id": 43,
+   "beat": 20,
+   "speaker": "N",
+   "text": "He remembered reading it.",
+   "tts": "He remembered reading it."
+  },
+  {
+   "id": 44,
+   "beat": 20,
+   "speaker": "N",
+   "text": "He'd thought, I'll reply in the morning.",
+   "tts": "He'd thought, I'll reply in the morning."
+  },
+  {
+   "id": 45,
+   "beat": 20,
+   "speaker": "N",
+   "text": "Then a cat appeared in a box.",
+   "tts": "Then a cat appeared in a box."
+  },
+  {
+   "id": 46,
+   "beat": 20,
+   "speaker": "N",
+   "text": "He'd watched the cat.",
+   "tts": "He'd watched the cat."
+  },
+  {
+   "id": 47,
+   "beat": 20,
+   "speaker": "N",
+   "text": "His mother had been awake. So had he. Same city, same minute, both lying in the dark, looking at screens.",
+   "tts": "His mother had been awake. So had he. Same city, same minute, both lying in the dark, looking at screens."
+  },
+  {
+   "id": 48,
+   "beat": 21,
+   "speaker": "N",
+   "text": "He turned toward her house.",
+   "tts": "He turned toward her house."
+  },
+  {
+   "id": 49,
+   "beat": 22,
+   "speaker": "N",
+   "text": "Her bed was gone. A trail of prints ran from her front door toward the bus stop.",
+   "tts": "Her bed was gone. A trail of prints ran from her front door toward the bus stop."
+  },
+  {
+   "id": 50,
+   "beat": 23,
+   "speaker": "N",
+   "text": "They weren't videos. They were photographs of Jonah.",
+   "tts": "They weren't videos. They were photographs of Jonah."
+  },
+  {
+   "id": 51,
+   "beat": 23,
+   "speaker": "N",
+   "text": "Graduation. The beach. His cousin's wedding, caught mid-blink. The same pictures repeated over and over.",
+   "tts": "Graduation. The beach. His cousin's wedding, caught mid-blink. The same pictures repeated over and over."
+  },
+  {
+   "id": 52,
+   "beat": 24,
+   "speaker": "N",
+   "text": "His mother's trail ended at the number 14 bus stop.",
+   "tts": "His mother's trail ended at the number fourteen bus stop."
+  },
+  {
+   "id": 53,
+   "beat": 25,
+   "speaker": "N",
+   "text": "She was sitting up in her bed beneath the shelter, doing a crossword. Someone had brought her tea.",
+   "tts": "She was sitting up in her bed beneath the shelter, doing a crossword. Someone had brought her tea."
+  },
+  {
+   "id": 54,
+   "beat": 25,
+   "speaker": "N",
+   "text": "She looked at him.",
+   "tts": "She looked at him."
+  },
+  {
+   "id": 55,
+   "beat": 26,
+   "speaker": "MUM",
+   "text": "\"You look terrible.\"",
+   "tts": "You look terrible."
+  },
+  {
+   "id": 56,
+   "beat": 26,
+   "speaker": "JONAH",
+   "text": "\"The hedge,\"",
+   "tts": "The hedge."
+  },
+  {
+   "id": 57,
+   "beat": 26,
+   "speaker": "N",
+   "text": "Jonah said, pulling a branch from his hair.",
+   "tts": "Jonah said, pulling a branch from his hair."
+  },
+  {
+   "id": 58,
+   "beat": 26,
+   "speaker": "MUM",
+   "text": "\"Have you eaten?\"",
+   "tts": "Have you eaten?"
+  },
+  {
+   "id": 59,
+   "beat": 26,
+   "speaker": "JONAH",
+   "text": "\"No.\"",
+   "tts": "No."
+  },
+  {
+   "id": 60,
+   "beat": 26,
+   "speaker": "MUM",
+   "text": "\"Thought so.\"",
+   "tts": "Thought so."
+  },
+  {
+   "id": 61,
+   "beat": 26,
+   "speaker": "N",
+   "text": "He sat beside her.",
+   "tts": "He sat beside her."
+  },
+  {
+   "id": 62,
+   "beat": 26,
+   "speaker": "JONAH",
+   "text": "\"You messaged me.\"",
+   "tts": "You messaged me."
+  },
+  {
+   "id": 63,
+   "beat": 26,
+   "speaker": "MUM",
+   "text": "\"I did.\"",
+   "tts": "I did."
+  },
+  {
+   "id": 64,
+   "beat": 26,
+   "speaker": "JONAH",
+   "text": "\"At one.\"",
+   "tts": "At one."
+  },
+  {
+   "id": 65,
+   "beat": 26,
+   "speaker": "MUM",
+   "text": "\"Mm.\"",
+   "tts": "Mm."
+  },
+  {
+   "id": 66,
+   "beat": 26,
+   "speaker": "JONAH",
+   "text": "\"I was awake.\"",
+   "tts": "I was awake."
+  },
+  {
+   "id": 67,
+   "beat": 26,
+   "speaker": "N",
+   "text": "She looked at him.",
+   "tts": "She looked at him."
+  },
+  {
+   "id": 68,
+   "beat": 26,
+   "speaker": "MUM",
+   "text": "\"I know.\"",
+   "tts": "I know."
+  },
+  {
+   "id": 69,
+   "beat": 26,
+   "speaker": "N",
+   "text": "Neither said anything else.",
+   "tts": "Neither said anything else."
+  },
+  {
+   "id": 70,
+   "beat": 27,
+   "speaker": "N",
+   "text": "That night, Jonah stayed in his old room, beneath the glow-in-the-dark stars he'd stuck up when he was nine.",
+   "tts": "That night, Jonah stayed in his old room, beneath the glow-in-the-dark stars he'd stuck up when he was nine."
+  },
+  {
+   "id": 71,
+   "beat": 27,
+   "speaker": "N",
+   "text": "His phone charged downstairs.",
+   "tts": "His phone charged downstairs."
+  },
+  {
+   "id": 72,
+   "beat": 27,
+   "speaker": "N",
+   "text": "He was bored. Properly bored. He turned over, checked the clock, and considered going down to get it.",
+   "tts": "He was bored. Properly bored. He turned over, checked the clock, and considered going down to get it."
+  },
+  {
+   "id": 73,
+   "beat": 28,
+   "speaker": "N",
+   "text": "At 1:12, the kettle clicked on.",
+   "tts": "At one twelve, the kettle clicked on."
+  },
+  {
+   "id": 74,
+   "beat": 28,
+   "speaker": "MUM",
+   "text": "\"You're awake?\"",
+   "tts": "You're awake?"
+  },
+  {
+   "id": 75,
+   "beat": 28,
+   "speaker": "N",
+   "text": "his mother called.",
+   "tts": "His mother called."
+  },
+  {
+   "id": 76,
+   "beat": 28,
+   "speaker": "JONAH",
+   "text": "\"Yeah.\"",
+   "tts": "Yeah."
+  },
+  {
+   "id": 77,
+   "beat": 28,
+   "speaker": "MUM",
+   "text": "\"Come down, then.\"",
+   "tts": "Come down, then."
+  },
+  {
+   "id": 78,
+   "beat": 28,
+   "speaker": "N",
+   "text": "She was at the kitchen table with two mugs. She'd already made his.",
+   "tts": "She was at the kitchen table with two mugs. She'd already made his."
+  },
+  {
+   "id": 79,
+   "beat": 29,
+   "speaker": "N",
+   "text": "They talked about the neighbour's fat cat. The number 14. Whether the bus still stopped by the chemist.",
+   "tts": "They talked about the neighbour's fat cat. The number fourteen. Whether the bus still stopped by the chemist."
+  },
+  {
+   "id": 80,
+   "beat": 29,
+   "speaker": "N",
+   "text": "His phone vibrated downstairs.",
+   "tts": "His phone vibrated downstairs."
+  },
+  {
+   "id": 81,
+   "beat": 29,
+   "speaker": "N",
+   "text": "Neither moved.",
+   "tts": "Neither moved."
+  },
+  {
+   "id": 82,
+   "beat": 29,
+   "speaker": "MUM",
+   "text": "\"Your phone,\"",
+   "tts": "Your phone."
+  },
+  {
+   "id": 83,
+   "beat": 29,
+   "speaker": "N",
+   "text": "she said.",
+   "tts": "She said."
+  },
+  {
+   "id": 84,
+   "beat": 29,
+   "speaker": "JONAH",
+   "text": "\"I know.\"",
+   "tts": "I know."
+  },
+  {
+   "id": 85,
+   "beat": 29,
+   "speaker": "MUM",
+   "text": "\"You're not checking?\"",
+   "tts": "You're not checking?"
+  },
+  {
+   "id": 86,
+   "beat": 29,
+   "speaker": "JONAH",
+   "text": "\"Later.\"",
+   "tts": "Later."
+  },
+  {
+   "id": 87,
+   "beat": 29,
+   "speaker": "N",
+   "text": "She nodded.",
+   "tts": "She nodded."
+  },
+  {
+   "id": 88,
+   "beat": 29,
+   "speaker": "N",
+   "text": "They carried on talking.",
+   "tts": "They carried on talking."
+  },
+  {
+   "id": 89,
+   "beat": 30,
+   "speaker": "N",
+   "text": "In the morning, Jonah woke up at the kitchen table. His neck hurt. His mug was empty. His mother's still had tea in it.",
+   "tts": "In the morning, Jonah woke up at the kitchen table. His neck hurt. His mug was empty. His mother's still had tea in it."
+  },
+  {
+   "id": 90,
+   "beat": 30,
+   "speaker": "N",
+   "text": "His phone was downstairs.",
+   "tts": "His phone was downstairs."
+  },
+  {
+   "id": 91,
+   "beat": 30,
+   "speaker": "N",
+   "text": "He couldn't remember the last time he'd fallen asleep somewhere other than his bed.",
+   "tts": "He couldn't remember the last time he'd fallen asleep somewhere other than his bed."
+  },
+  {
+   "id": 92,
+   "beat": 30,
+   "speaker": "N",
+   "text": "He took both mugs to the sink and washed them.",
+   "tts": "He took both mugs to the sink and washed them."
+  }
+ ],
+ "takes": [
+  {
+   "take": 0,
+   "beat": 1,
+   "speaker": "N",
+   "cues": [
+    0
+   ],
+   "tts": "At six oh four on Sunday morning, Jonah woke up to a bus horn."
+  },
+  {
+   "take": 1,
+   "beat": 2,
+   "speaker": "N",
+   "cues": [
+    1
+   ],
+   "tts": "He opened his eyes. Sky. Pigeons. A traffic light, two metres from his face, turning amber."
+  },
+  {
+   "take": 2,
+   "beat": 3,
+   "speaker": "N",
+   "cues": [
+    2,
+    3
+   ],
+   "tts": "His bed was in the middle of the roundabout on Carver Road. His duvet was still on him. One pillow lay in the road."
+  },
+  {
+   "take": 3,
+   "beat": 4,
+   "speaker": "N",
+   "cues": [
+    4
+   ],
+   "tts": "His phone rested on his chest. Three per cent battery."
+  },
+  {
+   "take": 4,
+   "beat": 5,
+   "speaker": "N",
+   "cues": [
+    5,
+    6,
+    7
+   ],
+   "tts": "A taxi stopped beside him. The driver stared. Jonah stared back. Then, for reasons he couldn't explain, he took a photo."
+  },
+  {
+   "take": 5,
+   "beat": 6,
+   "speaker": "N",
+   "cues": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "tts": "He posted it. Refreshed. Checked for likes. The bed moved. One stride. A taxi swerved around him, horn blaring. Jonah grabbed the headboard."
+  },
+  {
+   "take": 6,
+   "beat": 7,
+   "speaker": "N",
+   "cues": [
+    12,
+    13
+   ],
+   "tts": "He swiped again. Another stride. Into the next lane."
+  },
+  {
+   "take": 7,
+   "beat": 7,
+   "speaker": "DRIVER",
+   "cues": [
+    14
+   ],
+   "tts": "Stop!"
+  },
+  {
+   "take": 8,
+   "beat": 7,
+   "speaker": "N",
+   "cues": [
+    15,
+    16
+   ],
+   "tts": "The driver shouted. Jonah dropped the phone. The bed stopped."
+  },
+  {
+   "take": 9,
+   "beat": 8,
+   "speaker": "N",
+   "cues": [
+    17
+   ],
+   "tts": "Across the roundabout, a woman was sitting up in her own bed, holding her phone."
+  },
+  {
+   "take": 10,
+   "beat": 8,
+   "speaker": "WOMAN",
+   "cues": [
+    18
+   ],
+   "tts": "You too?"
+  },
+  {
+   "take": 11,
+   "beat": 8,
+   "speaker": "N",
+   "cues": [
+    19
+   ],
+   "tts": "Jonah nodded."
+  },
+  {
+   "take": 12,
+   "beat": 8,
+   "speaker": "WOMAN",
+   "cues": [
+    20
+   ],
+   "tts": "Don't touch the screen."
+  },
+  {
+   "take": 13,
+   "beat": 8,
+   "speaker": "JONAH",
+   "cues": [
+    21
+   ],
+   "tts": "I wasn't."
+  },
+  {
+   "take": 14,
+   "beat": 8,
+   "speaker": "WOMAN",
+   "cues": [
+    22
+   ],
+   "tts": "You were."
+  },
+  {
+   "take": 15,
+   "beat": 9,
+   "speaker": "N",
+   "cues": [
+    23,
+    24
+   ],
+   "tts": "By seven, the whole city knew. Beds were appearing in fountains, car parks, football pitches. Two people who'd gone to sleep back to back had woken up eleven kilometres apart."
+  },
+  {
+   "take": 16,
+   "beat": 10,
+   "speaker": "N",
+   "cues": [
+    25,
+    26
+   ],
+   "tts": "The rule was simple. Every swipe from the night before had moved you one step. The direction wasn't yours to choose. The feed decided."
+  },
+  {
+   "take": 17,
+   "beat": 11,
+   "speaker": "N",
+   "cues": [
+    27,
+    28,
+    29
+   ],
+   "tts": "Jonah checked his screen time. Four hours and twelve minutes. It had always been a number. This morning, it was thirty-one kilometres."
+  },
+  {
+   "take": 18,
+   "beat": 12,
+   "speaker": "N",
+   "cues": [
+    30
+   ],
+   "tts": "His phone died."
+  },
+  {
+   "take": 19,
+   "beat": 13,
+   "speaker": "N",
+   "cues": [
+    31,
+    32,
+    33,
+    34
+   ],
+   "tts": "He climbed out of bed and started walking home. That's when he noticed the prints. Small glowing rectangles on the ground, one for every swipe. Each still playing what he'd watched. A dog falling off a sofa. A man reviewing a sandwich. A stranger explaining why everyone else was wrong."
+  },
+  {
+   "take": 20,
+   "beat": 15,
+   "speaker": "N",
+   "cues": [
+    35
+   ],
+   "tts": "Jonah recognised maybe six."
+  },
+  {
+   "take": 21,
+   "beat": 16,
+   "speaker": "N",
+   "cues": [
+    36
+   ],
+   "tts": "The prints looped around the same streets, again and again. He'd travelled thirty-one kilometres to end up four from home."
+  },
+  {
+   "take": 22,
+   "beat": 17,
+   "speaker": "N",
+   "cues": [
+    37,
+    38
+   ],
+   "tts": "Outside the old launderette on Pell Street, the prints were piled thick. Most were from around two in the morning. Floods. A war. A hospital scan."
+  },
+  {
+   "take": 23,
+   "beat": 18,
+   "speaker": "N",
+   "cues": [
+    39
+   ],
+   "tts": "He remembered watching them. He hadn't known what to do with any of it. So he'd kept scrolling."
+  },
+  {
+   "take": 24,
+   "beat": 19,
+   "speaker": "N",
+   "cues": [
+    40,
+    41
+   ],
+   "tts": "Then he saw a grey message banner. Mum. One twelve A M."
+  },
+  {
+   "take": 25,
+   "beat": 19,
+   "speaker": "MUM",
+   "cues": [
+    42
+   ],
+   "tts": "You awake?"
+  },
+  {
+   "take": 26,
+   "beat": 20,
+   "speaker": "N",
+   "cues": [
+    43,
+    44,
+    45,
+    46,
+    47
+   ],
+   "tts": "He remembered reading it. He'd thought, I'll reply in the morning. Then a cat appeared in a box. He'd watched the cat. His mother had been awake. So had he. Same city, same minute, both lying in the dark, looking at screens."
+  },
+  {
+   "take": 27,
+   "beat": 21,
+   "speaker": "N",
+   "cues": [
+    48
+   ],
+   "tts": "He turned toward her house."
+  },
+  {
+   "take": 28,
+   "beat": 22,
+   "speaker": "N",
+   "cues": [
+    49
+   ],
+   "tts": "Her bed was gone. A trail of prints ran from her front door toward the bus stop."
+  },
+  {
+   "take": 29,
+   "beat": 23,
+   "speaker": "N",
+   "cues": [
+    50,
+    51
+   ],
+   "tts": "They weren't videos. They were photographs of Jonah. Graduation. The beach. His cousin's wedding, caught mid-blink. The same pictures repeated over and over."
+  },
+  {
+   "take": 30,
+   "beat": 24,
+   "speaker": "N",
+   "cues": [
+    52
+   ],
+   "tts": "His mother's trail ended at the number fourteen bus stop."
+  },
+  {
+   "take": 31,
+   "beat": 25,
+   "speaker": "N",
+   "cues": [
+    53,
+    54
+   ],
+   "tts": "She was sitting up in her bed beneath the shelter, doing a crossword. Someone had brought her tea. She looked at him."
+  },
+  {
+   "take": 32,
+   "beat": 26,
+   "speaker": "MUM",
+   "cues": [
+    55
+   ],
+   "tts": "You look terrible."
+  },
+  {
+   "take": 33,
+   "beat": 26,
+   "speaker": "JONAH",
+   "cues": [
+    56
+   ],
+   "tts": "The hedge."
+  },
+  {
+   "take": 34,
+   "beat": 26,
+   "speaker": "N",
+   "cues": [
+    57
+   ],
+   "tts": "Jonah said, pulling a branch from his hair."
+  },
+  {
+   "take": 35,
+   "beat": 26,
+   "speaker": "MUM",
+   "cues": [
+    58
+   ],
+   "tts": "Have you eaten?"
+  },
+  {
+   "take": 36,
+   "beat": 26,
+   "speaker": "JONAH",
+   "cues": [
+    59
+   ],
+   "tts": "No."
+  },
+  {
+   "take": 37,
+   "beat": 26,
+   "speaker": "MUM",
+   "cues": [
+    60
+   ],
+   "tts": "Thought so."
+  },
+  {
+   "take": 38,
+   "beat": 26,
+   "speaker": "N",
+   "cues": [
+    61
+   ],
+   "tts": "He sat beside her."
+  },
+  {
+   "take": 39,
+   "beat": 26,
+   "speaker": "JONAH",
+   "cues": [
+    62
+   ],
+   "tts": "You messaged me."
+  },
+  {
+   "take": 40,
+   "beat": 26,
+   "speaker": "MUM",
+   "cues": [
+    63
+   ],
+   "tts": "I did."
+  },
+  {
+   "take": 41,
+   "beat": 26,
+   "speaker": "JONAH",
+   "cues": [
+    64
+   ],
+   "tts": "At one."
+  },
+  {
+   "take": 42,
+   "beat": 26,
+   "speaker": "MUM",
+   "cues": [
+    65
+   ],
+   "tts": "Mm."
+  },
+  {
+   "take": 43,
+   "beat": 26,
+   "speaker": "JONAH",
+   "cues": [
+    66
+   ],
+   "tts": "I was awake."
+  },
+  {
+   "take": 44,
+   "beat": 26,
+   "speaker": "N",
+   "cues": [
+    67
+   ],
+   "tts": "She looked at him."
+  },
+  {
+   "take": 45,
+   "beat": 26,
+   "speaker": "MUM",
+   "cues": [
+    68
+   ],
+   "tts": "I know."
+  },
+  {
+   "take": 46,
+   "beat": 26,
+   "speaker": "N",
+   "cues": [
+    69
+   ],
+   "tts": "Neither said anything else."
+  },
+  {
+   "take": 47,
+   "beat": 27,
+   "speaker": "N",
+   "cues": [
+    70,
+    71,
+    72
+   ],
+   "tts": "That night, Jonah stayed in his old room, beneath the glow-in-the-dark stars he'd stuck up when he was nine. His phone charged downstairs. He was bored. Properly bored. He turned over, checked the clock, and considered going down to get it."
+  },
+  {
+   "take": 48,
+   "beat": 28,
+   "speaker": "N",
+   "cues": [
+    73
+   ],
+   "tts": "At one twelve, the kettle clicked on."
+  },
+  {
+   "take": 49,
+   "beat": 28,
+   "speaker": "MUM",
+   "cues": [
+    74
+   ],
+   "tts": "You're awake?"
+  },
+  {
+   "take": 50,
+   "beat": 28,
+   "speaker": "N",
+   "cues": [
+    75
+   ],
+   "tts": "His mother called."
+  },
+  {
+   "take": 51,
+   "beat": 28,
+   "speaker": "JONAH",
+   "cues": [
+    76
+   ],
+   "tts": "Yeah."
+  },
+  {
+   "take": 52,
+   "beat": 28,
+   "speaker": "MUM",
+   "cues": [
+    77
+   ],
+   "tts": "Come down, then."
+  },
+  {
+   "take": 53,
+   "beat": 28,
+   "speaker": "N",
+   "cues": [
+    78
+   ],
+   "tts": "She was at the kitchen table with two mugs. She'd already made his."
+  },
+  {
+   "take": 54,
+   "beat": 29,
+   "speaker": "N",
+   "cues": [
+    79,
+    80,
+    81
+   ],
+   "tts": "They talked about the neighbour's fat cat. The number fourteen. Whether the bus still stopped by the chemist. His phone vibrated downstairs. Neither moved."
+  },
+  {
+   "take": 55,
+   "beat": 29,
+   "speaker": "MUM",
+   "cues": [
+    82
+   ],
+   "tts": "Your phone."
+  },
+  {
+   "take": 56,
+   "beat": 29,
+   "speaker": "N",
+   "cues": [
+    83
+   ],
+   "tts": "She said."
+  },
+  {
+   "take": 57,
+   "beat": 29,
+   "speaker": "JONAH",
+   "cues": [
+    84
+   ],
+   "tts": "I know."
+  },
+  {
+   "take": 58,
+   "beat": 29,
+   "speaker": "MUM",
+   "cues": [
+    85
+   ],
+   "tts": "You're not checking?"
+  },
+  {
+   "take": 59,
+   "beat": 29,
+   "speaker": "JONAH",
+   "cues": [
+    86
+   ],
+   "tts": "Later."
+  },
+  {
+   "take": 60,
+   "beat": 29,
+   "speaker": "N",
+   "cues": [
+    87,
+    88
+   ],
+   "tts": "She nodded. They carried on talking."
+  },
+  {
+   "take": 61,
+   "beat": 30,
+   "speaker": "N",
+   "cues": [
+    89,
+    90,
+    91,
+    92
+   ],
+   "tts": "In the morning, Jonah woke up at the kitchen table. His neck hurt. His mug was empty. His mother's still had tea in it. His phone was downstairs. He couldn't remember the last time he'd fallen asleep somewhere other than his bed. He took both mugs to the sink and washed them."
+  }
+ ]
+}

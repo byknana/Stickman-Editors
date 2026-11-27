@@ -1,0 +1,1 @@
+{"name":"stickman-engine-render","version":"1.0.0","private":true,"type":"commonjs","description":"Reusable 2D stickman animation renderer: canvas drawing, rigs, camera, transitions, frame export to ffmpeg.","dependencies":{"@napi-rs/canvas":"^0.1.65"}}

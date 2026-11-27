@@ -1,0 +1,59 @@
+{
+ "model": "qwen_audio_tts",
+ "engine_note": "Qwen Audio 3.0 TTS Flash (Alibaba Cloud) via Higgsfield; user-specified for this project.",
+ "cast": {
+  "N": {
+   "name": "Alistair",
+   "voice_id": "d9d5c263-f84e-4752-97b5-3750fcc6fd2f",
+   "instruction": "Warm, dry British storyteller. Calm and unhurried, gentle irony, clear pauses between sentences."
+  },
+  "JONAH": {
+   "name": "Callum",
+   "voice_id": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+   "instruction": "Young British man, tired and flat, understated, a little sheepish. Natural, not theatrical."
+  },
+  "MUM": {
+   "name": "Nora",
+   "voice_id": "d081b915-6623-4a44-bacf-80d0f1c90a03",
+   "instruction": "Warm older British mother. Dry, gentle, few words, quietly affectionate. Unhurried."
+  },
+  "WOMAN": {
+   "name": "Quinn",
+   "voice_id": "80914268-dfae-4f76-8306-36f2d55f58f8",
+   "instruction": "British woman sitting in bed in traffic. Wary, blunt, urgent, slightly exasperated."
+  },
+  "DRIVER": {
+   "name": "Gideon",
+   "voice_id": "1ad38ba4-9cc4-4f2f-9fde-b0fefdf67ae5",
+   "instruction": "Furious taxi driver shouting out of his car window. One loud sharp word."
+  }
+ },
+ "beat_instruction": {
+  "N": {
+   "17": "Quiet and heavy. Slow, low British storyteller, sober.",
+   "18": "Quiet, slow, regretful British storyteller.",
+   "19": "Quiet, slow, careful British storyteller.",
+   "20": "Very quiet, slow, tender, regretful British storyteller.",
+   "23": "Soft, slow, moved British storyteller, holding back emotion.",
+   "26": "Soft, dry, gentle British storyteller.",
+   "30": "Soft, warm, slow morning tone. Gentle British storyteller.",
+   "9": "Brisk, lightly amused British storyteller.",
+   "10": "Clear, matter-of-fact British storyteller explaining a rule."
+  }
+ },
+ "line_instruction": {
+  "MUM:You awake?": "Soft, tentative, late at night, almost a whisper. A mother's text message.",
+  "MUM:I know.": "Very soft and tender. Knowing. A small pause before speaking.",
+  "MUM:Mm.": "A short, noncommittal closed-mouth hum.",
+  "MUM:You're awake?": "Gently calling up the stairs at night, a little surprised.",
+  "MUM:Come down, then.": "Warm, simple, calling up the stairs.",
+  "JONAH:I was awake.": "Quiet, admitting something. Small voice.",
+  "JONAH:Yeah.": "Called back quietly from upstairs, sleepy.",
+  "JONAH:Later.": "Quiet, content, certain.",
+  "JONAH:No.": "Small, honest, a little guilty.",
+  "MUM:Thought so.": "Dry, unsurprised, fond.",
+  "JONAH:The hedge.": "Deadpan, embarrassed explanation.",
+  "MUM:You look terrible.": "Dry and fond, looking him up and down.",
+  "JONAH:I know.": "Quiet, calm, unbothered. Easy and certain."
+ }
+}
